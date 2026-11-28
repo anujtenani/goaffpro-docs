@@ -72,6 +72,6 @@ For profile information, the following tags are available (if those are set in t
 
 </details>
 
-{% embed url="https://youtu.be/YMhLnup2C0E" %}
+{% embed url="https://youtu.be/LFs7PXmWRDU" %}
 Set Referral Link Parameters
 {% endembed %}
