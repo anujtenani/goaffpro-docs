@@ -2,22 +2,18 @@
 
 **GoAffPro** provides you with the option to remove the tracking cookie after the order is placed (using an affiliate referral).
 
-To remove the tracking cookie after the order is placed, go to the **General** section in the **Settings** tab of the GoAffPro admin panel.
+To remove the tracking cookie after the order is placed, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (3607).png" alt=""><figcaption><p>Settings > General</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4042).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
-Here, go to the Remove tracking after order section.
+Here, go to the Cookie section.
 
-![Remove tracking after order](<../../.gitbook/assets/image (1080).png>)
+<figure><img src="../../.gitbook/assets/image (4043).png" alt=""><figcaption><p>Cookie</p></figcaption></figure>
 
-Now, enable the toggle.&#x20;
+Now, enable the "**Remove tracking after order**" toggle.&#x20;
 
-![Enable the toggle](<../../.gitbook/assets/Annotation 2020-03-30 081515.png>)
+<figure><img src="../../.gitbook/assets/Screenshot 2026-11-30 15375921.png" alt=""><figcaption><p>Enable the "Remove tracking after" toggle</p></figcaption></figure>
 
 When you enable the option to remove the tracking cookie after an order is placed, the tracking cookie will automatically be removed after a customer has placed an order (using an affiliate referral).
 
-![](<../../.gitbook/assets/Annotation 2020-03-30 081655.png>)
-
-{% embed url="https://youtu.be/5-uC5yB6AX8" %}
-Remove Tracking Cookie After Sale
-{% endembed %}
+<figure><img src="../../.gitbook/assets/image (4045).png" alt=""><figcaption></figcaption></figure>

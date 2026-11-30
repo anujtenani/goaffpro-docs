@@ -10,14 +10,11 @@ The **Settings** tab in the admin panel allows you to adjust the settings of you
 
 ### General
 
-Here, you can manage **affiliate registrations** with options such as auto-approval of affiliates, etc. You can set up the **sales setting** for referral orders with options such as Include discounts, Exclude Shipping and Taxes, Disable Commission for Self Referral, and more. Additionally, you can set the cookie duration and signup bonus for affiliates.
+Here, you can manage **affiliate registrations** with options such as auto-approval of affiliates, etc. You can set up the **sales setting** for referral orders with options such as Include discounts, Exclude Shipping and Taxes, Disable Commission for Self Referral, and more. Additionally, you can set the timezone for reports and data downloading.&#x20;
 
 * Affiliate Registrations
 * Sales
-* Cookie Duration
-* Remove tracking after order
 * Timezone
-* Signup Bonus
 
 {% content-ref url="general.md" %}
 [general.md](general.md)

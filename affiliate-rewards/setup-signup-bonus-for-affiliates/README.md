@@ -6,27 +6,41 @@
 The signup bonus feature lets you give affiliates a bonus when they signup for your program.&#x20;
 {% endhint %}
 
-To set a signup bonus for affiliates, go to the **General** section in the **Settings** tab of the GoAffPro admin panel.
+To set a signup bonus for affiliates, go to the **Settings** section in the **Targets** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (118) (1).png" alt=""><figcaption><p>Settings > General</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4047).png" alt=""><figcaption><p>Targets > Settings</p></figcaption></figure>
 
 Here, go to the Signup Bonus section.
 
-![Signup Bonus](<../../.gitbook/assets/image (2950).png>)
+<figure><img src="../../.gitbook/assets/image (4049).png" alt=""><figcaption></figcaption></figure>
 
-Now, enter the bonus amount that you want to give to affiliates.
+Enter the bonus amount you want to give affiliates.
 
-![Enter the bonus amount](<../../.gitbook/assets/Annotation 2020-05-06 223819.png>)
+<figure><img src="../../.gitbook/assets/Screenshot 2026-11-30 160648.png" alt=""><figcaption><p>Enter the bonus amount</p></figcaption></figure>
 
 After this, click on **Save**.
 
-![Click on Save](<../../.gitbook/assets/Annotation 2020-05-06 224003.png>)
+<figure><img src="../../.gitbook/assets/Screenshot 2026-11-30 1606561423.png" alt=""><figcaption><p>Click on Save</p></figcaption></figure>
 
-{% hint style="info" %}
-You can also set the signup bonus for affiliates in the Signup Bonus section of the Targets tab.&#x20;
-{% endhint %}
+The signup bonus will be set for your affiliates.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (119) (1).png" alt=""><figcaption><p>Targets > Settings > Signup Bonus</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4050).png" alt=""><figcaption></figcaption></figure>
+
+<details>
+
+<summary>View Signup Bonus Credited to Affiliates</summary>
+
+**To view the signup bonuses credited to affiliates:**
+
+Go to the **Signup Bonus** section in the **Targets** tab of the GoAffPro admin panel.&#x20;
+
+<figure><img src="../../.gitbook/assets/image (142).png" alt=""><figcaption></figcaption></figure>
+
+Here, you can view the date, affiliate name, and credited bonus.
+
+![](<../../.gitbook/assets/Screenshot 2021-01-18 201512.png>)
+
+</details>
 
 {% embed url="https://youtu.be/_-z7fzjvZdw" %}
 Setup Signup Bonus for Affiliates

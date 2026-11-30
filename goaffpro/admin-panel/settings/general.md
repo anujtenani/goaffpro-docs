@@ -59,28 +59,6 @@ If enabled, the affiliate sales where the commission is $0 will also be recorded
 [setup-referred-sales-settings](../../../program-settings/setup-referred-sales-settings/)
 {% endcontent-ref %}
 
-### Cookie Duration
-
-A **cookie** is used to identify a user and save site information for the user. Cookies help in customizing and preparing the web page for a user.
-
-In the **Cookie Duration** option, you can choose the time period for the affiliate tracking cookie (to be saved in the browser of the customer) after which the cookie will expire.&#x20;
-
-<figure><img src="../../../.gitbook/assets/image (200) (1).png" alt=""><figcaption><p>Cookie Duration</p></figcaption></figure>
-
-{% content-ref url="../../../program-settings/set-cookie-duration/" %}
-[set-cookie-duration](../../../program-settings/set-cookie-duration/)
-{% endcontent-ref %}
-
-### Remove tracking after order
-
-The **Remove tracking after order** option can remove the tracking cookie after an order is placed using an affiliate's referral.
-
-![Remove tracking after order](<../../../.gitbook/assets/image (625).png>)
-
-{% content-ref url="../../../program-settings/set-cookie-duration/remove-tracking-cookie-after-sale.md" %}
-[remove-tracking-cookie-after-sale.md](../../../program-settings/set-cookie-duration/remove-tracking-cookie-after-sale.md)
-{% endcontent-ref %}
-
 ### Timezone
 
 The **Timezone** option is used to set the timezone for the app to download data reports.
@@ -89,20 +67,6 @@ The **Timezone** option is used to set the timezone for the app to download data
 
 {% content-ref url="../../../program-settings/download-data-reports/setup-timezone.md" %}
 [setup-timezone.md](../../../program-settings/download-data-reports/setup-timezone.md)
-{% endcontent-ref %}
-
-### Signup Bonus
-
-**Signup Bonus** allows you to give affiliates a bonus when they register for the program.
-
-<figure><img src="../../../.gitbook/assets/image (201) (1).png" alt=""><figcaption><p>Signup Bonus</p></figcaption></figure>
-
-{% hint style="info" %}
-This is a useful tool to bring in **more affiliates** by giving them a financial incentive to join your affiliate campaign.&#x20;
-{% endhint %}
-
-{% content-ref url="../../../affiliate-rewards/setup-signup-bonus-for-affiliates/" %}
-[setup-signup-bonus-for-affiliates](../../../affiliate-rewards/setup-signup-bonus-for-affiliates/)
 {% endcontent-ref %}
 
 ***
