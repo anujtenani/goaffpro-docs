@@ -8,11 +8,11 @@ To customize the invoice template for affiliate payments, go to the **Payments**
 
 Here, go to the Invoices section.
 
-<figure><img src="../../.gitbook/assets/image (213).png" alt=""><figcaption><p>Invoices</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4054).png" alt=""><figcaption><p>Invoices</p></figcaption></figure>
 
 Now, click on the **template**.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2025-03-10 1533083.png" alt=""><figcaption><p>Click on the template</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-01 18541641.png" alt=""><figcaption><p>Click on the template</p></figcaption></figure>
 
 This will open up the Edit Invoice Template section.
 

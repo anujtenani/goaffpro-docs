@@ -2,9 +2,9 @@
 
 **GoAffPro** provides you with the option to make the W9 form mandatory for your affiliates.&#x20;
 
-To make the W9 form mandatory for your affiliates, go to **Settings > Extras > W9 Form** and enable the **toggle**.&#x20;
+To make the W9 form mandatory for your affiliates, go to **Settings > Payments > W9 Form** and enable the **toggle**.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image (48) (1).png" alt=""><figcaption><p>Settings > Extras > W9 Form</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4055).png" alt=""><figcaption><p>Settings > Payments > W9 Form</p></figcaption></figure>
 
 Now, go to the **Look and Feel > Affiliate Dashboard > Dashboard Tabs** section.&#x20;
 
