@@ -10,8 +10,8 @@ To fill and submit Form-1099-MISC, you need to collect [Form W-9 ](https://www.i
 
 To collect Form W-9 from affiliates, you can enable the W9 Form functionality from the Settings > Extras section. Once enabled, your affiliates can fill this form from within their dashboard in the Settings tab.
 
-{% content-ref url="../../program-settings/extra-settings/w9-form-for-affiliates/" %}
-[w9-form-for-affiliates](../../program-settings/extra-settings/w9-form-for-affiliates/)
+{% content-ref url="w9-form-for-affiliates/" %}
+[w9-form-for-affiliates](w9-form-for-affiliates/)
 {% endcontent-ref %}
 
 Once they have filled out the form, a PDF gets generated and sent to you (and to the affiliates). The generated PDF can be downloaded from the Affiliate Files tab in the GoAffPro admin panel.
@@ -24,8 +24,8 @@ Merchants do not have to withhold tax/payments from the affiliates. They only ha
 
 To generate the 1099-NEC form for affiliates, go to the Settings > Extras > W9 Form section, and generate it from there. You can generate the form for eligible affiliates who received more than $600 in payouts during the previous year.
 
-{% content-ref url="../../program-settings/extra-settings/w9-form-for-affiliates/generate-1099-nec-form-for-affiliates.md" %}
-[generate-1099-nec-form-for-affiliates.md](../../program-settings/extra-settings/w9-form-for-affiliates/generate-1099-nec-form-for-affiliates.md)
+{% content-ref url="w9-form-for-affiliates/generate-1099-nec-form-for-affiliates.md" %}
+[generate-1099-nec-form-for-affiliates.md](w9-form-for-affiliates/generate-1099-nec-form-for-affiliates.md)
 {% endcontent-ref %}
 
 The 1099-NEC form will be generated as a downloadable PDF for you and your affiliates.

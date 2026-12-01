@@ -176,8 +176,8 @@ The **W9 Forms** feature allows you to easily collect W9 Forms from your affilia
 
 ![W9 Forms](<../../../.gitbook/assets/Annotation 2020-02-18 045613.png>)
 
-{% content-ref url="../../../program-settings/extra-settings/w9-form-for-affiliates/" %}
-[w9-form-for-affiliates](../../../program-settings/extra-settings/w9-form-for-affiliates/)
+{% content-ref url="../../../affiliate-payments/settings/w9-form-for-affiliates/" %}
+[w9-form-for-affiliates](../../../affiliate-payments/settings/w9-form-for-affiliates/)
 {% endcontent-ref %}
 
 ### Invoices
@@ -196,8 +196,8 @@ The **Earnings Report** feature enables affiliates to download a payout report i
 
 <figure><img src="../../../.gitbook/assets/image (3823).png" alt=""><figcaption><p>Earnings Report</p></figcaption></figure>
 
-{% content-ref url="../../../program-settings/extra-settings/earnings-report-for-affiliates.md" %}
-[earnings-report-for-affiliates.md](../../../program-settings/extra-settings/earnings-report-for-affiliates.md)
+{% content-ref url="../../../affiliate-payments/settings/earnings-report-for-affiliates.md" %}
+[earnings-report-for-affiliates.md](../../../affiliate-payments/settings/earnings-report-for-affiliates.md)
 {% endcontent-ref %}
 
 ### Legal Documents

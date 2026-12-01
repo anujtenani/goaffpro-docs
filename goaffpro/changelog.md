@@ -154,7 +154,7 @@ You can set this from the Targets > Settings > Target Bonus section.&#x20;
 
 #### Earnings Report
 
-Enable affiliates to download a [payout earnings report](../program-settings/extra-settings/earnings-report-for-affiliates.md) from their dashboard in PDF format. It also lets you customize the earnings report template.&#x20;
+Enable affiliates to download a [payout earnings report](../affiliate-payments/settings/earnings-report-for-affiliates.md) from their dashboard in PDF format. It also lets you customize the earnings report template.&#x20;
 
 You can enable the Earnings Report option from the Settings > Extras section.&#x20;
 
@@ -393,7 +393,7 @@ You can enable this from the Settings > General > Sales section.&#x20;
 
 #### 1099-NEC form
 
-Generate and issue the [1099-NEC form](../program-settings/extra-settings/w9-form-for-affiliates/generate-1099-nec-form-for-affiliates.md) for your affiliates for your tax filings.&#x20;
+Generate and issue the [1099-NEC form](../affiliate-payments/settings/w9-form-for-affiliates/generate-1099-nec-form-for-affiliates.md) for your affiliates for your tax filings.&#x20;
 
 You can generate them from the Settings > Extras > W9 Form section.&#x20;
 
@@ -527,7 +527,7 @@ You can set this up from Look and Feel > Toolbars > Share A Cart option. You wil
 
 #### Mandatory W9 form Requirement for Affiliates
 
-Make it [mandatory for affiliates](../program-settings/extra-settings/w9-form-for-affiliates/mandatory-w9-form-requirement-for-affiliates.md) to complete the W9 form, required for tax filing purposes.&#x20;
+Make it [mandatory for affiliates](../affiliate-payments/settings/w9-form-for-affiliates/mandatory-w9-form-requirement-for-affiliates.md) to complete the W9 form, required for tax filing purposes.&#x20;
 
 You can set this from the Look and Feel > Affiliate Dashboard > Dashboard Tabs > Edit Form. Create a W9 form profile field > Set it as required > Enable the "Disable dashboard access until the profile is completed" option.&#x20;
 

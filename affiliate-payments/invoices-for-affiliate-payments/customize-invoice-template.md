@@ -2,9 +2,9 @@
 
 **GoAffPro** provides you with the option to customize the invoice template for affiliate payments.
 
-To customize the invoice template for affiliate payments, go to the **Extras** section in the **Settings** tab of the GoAffPro admin panel.
+To customize the invoice template for affiliate payments, go to the **Payments** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (41) (1).png" alt=""><figcaption><p>Settings > Extras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
 
 Here, go to the Invoices section.
 

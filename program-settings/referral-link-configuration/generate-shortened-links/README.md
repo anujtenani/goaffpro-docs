@@ -10,4 +10,4 @@ The **Generate Shortened Links** section allows you to shorten the affiliate ref
 
 Here, go to the **Settings > Advanced > Referral link > Generate Shortened Links** section of the GoAffPro admin panel.
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Generate Shortened Links</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Generate Shortened Links</p></figcaption></figure>
