@@ -4,7 +4,7 @@
 
 To enable invoice downloads for affiliates, go to the **Payments** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
 
 Here, go to the Invoices section.
 

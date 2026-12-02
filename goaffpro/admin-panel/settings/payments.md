@@ -4,7 +4,7 @@ description: GoAffPro Admin Panel > Settings > Payments
 
 # Payments
 
-The **Payments** section can be used to set up payment settings for the program, such as the supported payment methods for affiliates, payment terms, the default payment method, commission hold time, minimum payout amount, and withholding tax.
+The **Payments** section can be used to set up payment settings for the program, such as the supported payment methods for affiliates, payment terms, the default payment method, commission hold time, minimum payout amount, withholding tax, W9 forms and invoices.&#x20;
 
 <figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
 
@@ -92,6 +92,36 @@ The **Withholding Tax/Retention Tax/TDS** option can be used to set the tax perc
 
 {% content-ref url="../../../affiliate-payments/settings/setup-tax-deduction-for-affiliate-payouts/" %}
 [setup-tax-deduction-for-affiliate-payouts](../../../affiliate-payments/settings/setup-tax-deduction-for-affiliate-payouts/)
+{% endcontent-ref %}
+
+### W9 Forms
+
+The **W9 Forms** feature allows you to collect W9 Forms from your affiliates for tax filing.
+
+![W9 Forms](<../../../.gitbook/assets/Annotation 2020-02-18 045613.png>)
+
+{% content-ref url="../../../affiliate-payments/settings/w9-form-for-affiliates/" %}
+[w9-form-for-affiliates](../../../affiliate-payments/settings/w9-form-for-affiliates/)
+{% endcontent-ref %}
+
+### Invoices
+
+The **Invoices** feature can be used to automatically create invoices for commission payouts. It allows you to download the invoices in the Payment History section of the Payouts tab. There is also an option to allow affiliates to download invoices from their account dashboard.
+
+![Invoices](<../../../.gitbook/assets/image (2872).png>)
+
+{% content-ref url="../../../affiliate-payments/invoices-for-affiliate-payments/" %}
+[invoices-for-affiliate-payments](../../../affiliate-payments/invoices-for-affiliate-payments/)
+{% endcontent-ref %}
+
+### Earnings Report
+
+The **Earnings Report** feature enables affiliates to download a payout report in PDF format directly from their dashboard.
+
+<figure><img src="../../../.gitbook/assets/image (3823).png" alt=""><figcaption><p>Earnings Report</p></figcaption></figure>
+
+{% content-ref url="../../../affiliate-payments/settings/earnings-report-for-affiliates.md" %}
+[earnings-report-for-affiliates.md](../../../affiliate-payments/settings/earnings-report-for-affiliates.md)
 {% endcontent-ref %}
 
 ***

@@ -17,4 +17,4 @@ The **Payments** settings can be used to set up different payment options for af
 
 Go to the **Settings** > **Payments** section of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>

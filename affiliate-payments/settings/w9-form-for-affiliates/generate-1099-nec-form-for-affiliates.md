@@ -4,7 +4,7 @@
 
 To generate the 1099-NEC form for affiliates, go to the **Payments** section of the **Settings** tab in the GoAffPro admin panel.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
 
 Here, go to the W9 Forms section.&#x20;
 

@@ -8,11 +8,11 @@ The invoices feature lets you generate invoices for commission payments you make
 
 To automatically generate invoices for affiliate payments, go to the **Payments** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
 
 Here, go to the Invoices section.
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Invoices</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption><p>Invoices</p></figcaption></figure>
 
 Now, enable the **toggle**.
 

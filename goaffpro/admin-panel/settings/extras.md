@@ -1,8 +1,12 @@
+---
+description: GoAffPro Admin Panel > Settings > Extras
+---
+
 # Extras
 
-In the **Extras** section, you can enable features such as targets and bonuses, customer-affiliate connections, affiliate groups, invoices, and more.
+In the **Extras** section, you can enable features such as targets and bonuses, customer-affiliate connections, affiliate groups, party plans, and more.
 
-<figure><img src="../../../.gitbook/assets/image (178).png" alt=""><figcaption><p>Settings > Extras</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Extras</p></figcaption></figure>
 
 ### Targets and Bonuses
 
@@ -168,36 +172,6 @@ After you enable this feature, a new tab called **Membership fee** will appear i
 
 {% content-ref url="../setup/membership-plans.md" %}
 [membership-plans.md](../setup/membership-plans.md)
-{% endcontent-ref %}
-
-### W9 Forms
-
-The **W9 Forms** feature allows you to easily collect W9 Forms from your affiliates for tax filing.
-
-![W9 Forms](<../../../.gitbook/assets/Annotation 2020-02-18 045613.png>)
-
-{% content-ref url="../../../affiliate-payments/settings/w9-form-for-affiliates/" %}
-[w9-form-for-affiliates](../../../affiliate-payments/settings/w9-form-for-affiliates/)
-{% endcontent-ref %}
-
-### Invoices
-
-The **Invoices** feature can be used to automatically create invoices for commission payouts. It allows you to download the invoices in the Payment History section of the Payouts tab. There is also an option to allow affiliates to download invoices from their account dashboard.
-
-![Invoices](<../../../.gitbook/assets/image (2872).png>)
-
-{% content-ref url="../../../affiliate-payments/invoices-for-affiliate-payments/" %}
-[invoices-for-affiliate-payments](../../../affiliate-payments/invoices-for-affiliate-payments/)
-{% endcontent-ref %}
-
-### Earnings Report
-
-The **Earnings Report** feature enables affiliates to download a payout report in PDF format directly from their dashboard.
-
-<figure><img src="../../../.gitbook/assets/image (3823).png" alt=""><figcaption><p>Earnings Report</p></figcaption></figure>
-
-{% content-ref url="../../../affiliate-payments/settings/earnings-report-for-affiliates.md" %}
-[earnings-report-for-affiliates.md](../../../affiliate-payments/settings/earnings-report-for-affiliates.md)
 {% endcontent-ref %}
 
 ### Legal Documents
