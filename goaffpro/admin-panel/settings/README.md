@@ -10,7 +10,7 @@ The **Settings** tab in the admin panel allows you to adjust the settings of you
 
 ### General
 
-Here, you can manage **affiliate registrations** with options such as auto-approval of affiliates, etc. You can set up the **sales setting** for referral orders with options such as Include discounts, Exclude Shipping and Taxes, Disable Commission for Self Referral, and more. Additionally, you can set the timezone for reports and data downloading.&#x20;
+Here, you can manage **affiliate registrations** with options such as auto-approval of affiliates, etc. You can set up the **sales settings** for referral orders with options such as Include discounts, Exclude Shipping and Taxes, Disable Commission for Self Referral, and more. Additionally, you can set the timezone for reports and data downloading.&#x20;
 
 * Affiliate Registrations
 * Sales
@@ -36,7 +36,7 @@ Here, you can set up the **email address** and the notification email address th
 
 ### Payments
 
-Here, you can select the supported **payment methods** for affiliates. Set the payment terms, commission hold time, and minimum payout amount options. You can also set up tax deductions on affiliate payouts.&#x20;
+Here, you can select the supported **payment methods** for affiliates. Set the payment terms, commission hold time, and minimum payout amount options. You can also set up tax deductions on affiliate payouts, collect the W9 form from affiliates, and generate invoices or earnings reports for the commission payments made to them.&#x20;
 
 * Supported Payment Methods&#x20;
 * Default Payment Method
@@ -46,6 +46,10 @@ Here, you can select the supported **payment methods** for affiliates. Set the p
 * Minimum Payout
 * Payout Scheduler
 * Withholding Tax/Retention Tax/TDS
+* W9 Form
+* T4A Information
+* Invoices
+* Earnings Report
 
 {% content-ref url="payments.md" %}
 [payments.md](payments.md)
@@ -53,29 +57,25 @@ Here, you can select the supported **payment methods** for affiliates. Set the p
 
 ### Extras
 
-Here, you can enable options such as targets, customer-affiliate connections, membership fees, influencer seeding, referral forms, and more. You also have the option to set up the affiliate mini-store and public store. Additionally, you can set up invoices, W9 forms and, create manager accounts.
+Here, you can enable options such as targets, customer-affiliate connections, membership fees, influencer seeding, referral forms, and more. You also have the option to set up the affiliate mini-store and public store. Additionally, you can set up manager accounts for your team to access the admin panel.
 
 * Targets and Bonuses
 * Form based referrals
-* Party plans
 * Customer-Affiliate Connect&#x20;
 * Affiliate Groups
 * Affiliate tasks and activities
 * Compensation plans
 * Automations
-* Social Media Campaigns
+* Bulk Tools
 * Party plans
 * Affiliate Store
 * Affiliate Public Store
 * Refer-A-Friend
 * Influencer Seeding
 * Membership fees
-* W9 Form
-* Invoices
-* Earnings Report
 * Legal Documents
 * Manager Accounts
-* Manager only access
+  * Manager only access
 * Account Owner
 * Two Factor authentication
 
@@ -133,24 +133,8 @@ Here, you can set up development features such as adding webhooks, generating ac
 
 ### Advanced&#x20;
 
-Here, you can **customize the affiliate program** using advanced options. You can customize the affiliate program by setting up the default referral link, configuring link parameters, and generating shortened links. Arrange conversion preferences, enable order and customer tags, and set up two-factor authentication for security. You also have the option to disable the affiliate program if needed.
+Here, you can **customize the affiliate program** with advanced options. Set up deductions for the cost of goods when calculating affiliate commissions, automatically approve affiliates from UTM sources, enable multi-currency conversion for commissions, and set up sales reporting settings. Additionally, you can implement single sign-on for affiliates through the customer accounts page, create an alias for the affiliate portal, and choose to disable the program if needed.
 
-* Referral Link
-  * Default Referral Link
-  * Auto ref linking
-  * Multiple referral codes
-  * Referral Link Style
-  * Referral Link Identifiers
-  * Referral Link Parameters
-  * Generate Shortened Links
-* Conversion Preference Order
-* Customer cookie consent
-* Cart based tracking
-* Blocked IP/Origins
-* Block Google Ads
-* Click to conversion window
-* Order processing delay
-* Affiliate Conflict Resolution
 * Cost of Goods deduction
 * Auto approve affiliates from
 * Multi Currency

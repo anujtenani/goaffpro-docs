@@ -2,9 +2,9 @@
 
 **GoAffPro** provides you with the option to enable affiliates to download their payout report.
 
-To enable affiliates to download their payout report, go to the **Extras** section in the Settings tab of the GoAffPro admin panel.
+To enable affiliates to download their payout report, go to the **Payments** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (69).png" alt=""><figcaption><p>Settings > Extras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Payments</p></figcaption></figure>
 
 Here, go to the Earnings Reports section.
 
