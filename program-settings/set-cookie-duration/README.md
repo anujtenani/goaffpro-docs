@@ -25,3 +25,7 @@ After this, click on **Save**.
 The customer (referred by an affiliate) will now be tracked for the duration set in the cookie duration section.
 
 <figure><img src="../../.gitbook/assets/image (4044).png" alt=""><figcaption></figcaption></figure>
+
+{% embed url="https://youtu.be/hnwt07D31rk" %}
+Set Cookie Duration
+{% endembed %}
