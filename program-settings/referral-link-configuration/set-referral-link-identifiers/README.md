@@ -6,13 +6,13 @@
 The referral link identifier option allows you to set a unique identifier for the affiliate links. It allows you to personalize the appearance of the referral link by setting up a custom identifier.
 {% endhint %}
 
-To set up the referral link identifiers, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To set up the referral link identifiers, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../../.gitbook/assets/image (25) (1).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Referral link section.
 
-<figure><img src="../../../.gitbook/assets/image (26) (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Now, click on the **Referral Link Identifiers** option.
 

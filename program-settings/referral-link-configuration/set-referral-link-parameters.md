@@ -6,13 +6,13 @@
 The referral link parameters option lets you add UTM parameters to the affiliate referral links. This allows tracking specific information, such as the source, medium, and campaign associated with each referral link.
 {% endhint %}
 
-To set parameters for affiliate referral links, go to the **Advanced** section of the **Settings** tab in the GoAffPro admin panel.
+To set parameters for affiliate referral links, go to the **Tracking & Attribution** section of the **Settings** tab in the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2026-10-21 174223 (2).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Referral link section.
 
-<figure><img src="../../.gitbook/assets/image (3996).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Now, click on the **Referral Link Parameters** option.
 

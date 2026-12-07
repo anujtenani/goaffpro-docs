@@ -22,6 +22,7 @@ The **Integrations** section allows you to integrate third party applications wi
 * [CampaignMonitor](campaignmonitor-integration.md)
 * [Squarespace Conversion](squarespace-conversion-integration.md)&#x20;
 * [Squarespace/Acuity Scheduling](squarespace-acuity-scheduling-integration.md)
+* [Shopify Hydrogen/Headless](shopify-hydrogen-headless-setup.md)&#x20;
 * [Shopify Buy Button](shopify-buy-button-integration.md)
 * [Third Party Checkout](third-party-checkout-integration.md)
 * [ReCharge Payments](recharge-payments-integration.md)

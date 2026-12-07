@@ -6,13 +6,13 @@
 The referral code style option allows you to customize how referral codes are generated for affiliates. Referral codes are unique codes found at the end of the referral link. You can configure the referral code style to be generated in formats such as random strings, affiliate names, and more.
 {% endhint %}
 
-To set the referral link style for affiliates, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To set the referral link style for affiliates, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (3417).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Referral link section.
 
-<figure><img src="../../.gitbook/assets/image (3418).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Now, click on the **Referral Link Style** option.
 

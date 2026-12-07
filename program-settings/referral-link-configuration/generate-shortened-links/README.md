@@ -6,8 +6,8 @@ The **Generate Shortened Links** section allows you to shorten the affiliate ref
 * [Generate Bitly Links for Existing Affiliates](generate-shortened-bitly-links/generate-bitly-links-for-existing-affiliates.md)
 * [Generate Shortened Links with Shopify Shortener](generate-shortened-links-with-shopify-shortener.md)
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2026-10-21 174223.png" alt=""><figcaption><p>Settings > Advanced > Referral link</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution > Referral link</p></figcaption></figure>
 
-Here, go to the **Settings > Advanced > Referral link > Generate Shortened Links** section of the GoAffPro admin panel.
+Here, go to the **Settings > Tracking & Attribution > Referral link > Generate Shortened Links** section of the GoAffPro admin panel.
 
 <figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Generate Shortened Links</p></figcaption></figure>

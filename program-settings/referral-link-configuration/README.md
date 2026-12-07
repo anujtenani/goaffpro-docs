@@ -12,6 +12,6 @@ The **Referral Link** section allows for various configurations of affiliate ref
   * [Generate Shortened Bitly Links](generate-shortened-links/generate-shortened-bitly-links/)
   * [Generate Shortened Links with Shopify Shortener](generate-shortened-links/generate-shortened-links-with-shopify-shortener.md)
 
-Go to the **Settings > Advanced > Referral link** section of the GoAffPro admin panel.
+Go to the **Settings > Tracking & Attribution > Referral link** section of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2026-10-21 174223 (1).png" alt=""><figcaption><p>Settings > Advanced > Referral link</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution > Referral link</p></figcaption></figure>

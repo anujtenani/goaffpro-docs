@@ -6,7 +6,7 @@ description: GoAffPro Admin Panel > Settings > Extras
 
 In the **Extras** section, you can enable features such as targets and bonuses, customer-affiliate connections, affiliate groups, party plans, and more.
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Extras</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption><p>Settings > Extras</p></figcaption></figure>
 
 ### Targets and Bonuses
 

@@ -2,13 +2,13 @@
 
 **GoAffPro** provides you with the option to shorten affiliate referral links as Bitly links.
 
-To shorten affiliate links as Bitly links, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To shorten affiliate links as Bitly links, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../../../.gitbook/assets/image (4004).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Referral link section.
 
-<figure><img src="../../../../.gitbook/assets/image (4006).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Now, click on the **Generate Shortened Links** option.
 

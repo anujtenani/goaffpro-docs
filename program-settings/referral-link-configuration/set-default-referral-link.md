@@ -8,37 +8,37 @@ The default referral link option lets you set the default link of the store that
 For example, if you want all affiliate links to direct to a specific product page in your store, you can set the URL of that product page as the default referral link.
 {% endhint %}
 
-To set the default referral link for affiliates, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.&#x20;
+To set the default referral link for affiliates, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (3411).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Referral link section.
 
-<figure><img src="../../.gitbook/assets/image (3412).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Now, click on the **Default Referral Link** option.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-01-23 115040.png" alt=""><figcaption><p>Click on the Default Referral Link option</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-07 175210.png" alt=""><figcaption><p>Click on the Default Referral Link option</p></figcaption></figure>
 
 This will open up the Update default referral link window.
 
-<figure><img src="../../.gitbook/assets/image (3421).png" alt=""><figcaption><p>Update default referral link</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4057).png" alt=""><figcaption><p>Update default referral link</p></figcaption></figure>
 
-Here, set the URL of the page, you want customers to get directed to when they click on the referral link of affiliates.
+Here, set the URL of the page you want customers to be directed to when they click on affiliate referral links.
 
 {% hint style="info" %}
-The default referral link field when left blank, will set the referral link of affiliates to direct customers to the landing page of your store.
+If the default referral link field is left blank, affiliates will have their referral links set to direct customers to your store's landing page.**​**
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-01-23 115105.png" alt=""><figcaption><p>Set the URL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-07 175214.png" alt=""><figcaption><p>Set the URL</p></figcaption></figure>
 
 After this, click on **Submit**.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-01-23 1154122.png" alt=""><figcaption><p>Click on Submit</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-07 17521824.png" alt=""><figcaption><p>Click on Submit</p></figcaption></figure>
 
 Finally, the default referral link will be set for affiliates.
 
-<figure><img src="../../.gitbook/assets/image (3419).png" alt=""><figcaption><p>The default referral link will be set</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4056).png" alt=""><figcaption><p>The default referral link will be set</p></figcaption></figure>
 
 The referral link for all affiliates will automatically update to the page URL set in the default referral link section.
 
