@@ -213,7 +213,7 @@ You can integrate it by pasting the widget code (from the chat service) to the L
 
 #### Click to Conversion Window
 
-Set a [timeframe](../program-settings/advanced-settings/set-click-to-conversion-window.md) during which a referred customer must make a purchase for the affiliate to receive credit for that sale. It can help in preventing fraud, such as cookie stuffing on the order confirmation page through browser extensions.
+Set a [timeframe](../program-settings/tracking-and-attribution-settings/set-click-to-conversion-window.md) during which a referred customer must make a purchase for the affiliate to receive credit for that sale. It can help in preventing fraud, such as cookie stuffing on the order confirmation page through browser extensions.
 
 You can set it from the Settings > Advanced > Click to Conversion window section.
 
@@ -233,7 +233,7 @@ You can set this from the Settings > Advanced > Tracking Performance section.
 
 #### Block Google Ads Update
 
-The [Block Google Ads](../program-settings/advanced-settings/block-commission-from-google-ads.md) feature has been updated. It now lets you set sales made through Google ad clicks to a pending sale status or to ignore ad clicks.&#x20;
+The [Block Google Ads](../program-settings/tracking-and-attribution-settings/block-commission-from-google-ads.md) feature has been updated. It now lets you set sales made through Google ad clicks to a pending sale status or to ignore ad clicks.&#x20;
 
 You can set this from the Settings > Advanced > Block Google Ads section.
 

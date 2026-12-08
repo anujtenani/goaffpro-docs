@@ -208,8 +208,8 @@ Here, you can select different conditions, set the matching value, and select th
 
 <figure><img src="../../../.gitbook/assets/image (3668).png" alt=""><figcaption><p>Select condition</p></figcaption></figure>
 
-{% content-ref url="../../../affiliate-commissions/advanced-settings/setup-rule-based-tracking-for-sales/" %}
-[setup-rule-based-tracking-for-sales](../../../affiliate-commissions/advanced-settings/setup-rule-based-tracking-for-sales/)
+{% content-ref url="../../../program-settings/tracking-and-attribution-settings/setup-rule-based-tracking-for-sales/" %}
+[setup-rule-based-tracking-for-sales](../../../program-settings/tracking-and-attribution-settings/setup-rule-based-tracking-for-sales/)
 {% endcontent-ref %}
 
 ### Commission Modifiers

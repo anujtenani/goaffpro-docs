@@ -6,9 +6,9 @@
 The Block Google Ads feature lets you prevent sales made via Google ad clicks from being recorded by the app.&#x20;
 {% endhint %}
 
-To block commission for affiliates on sales that get recorded via Google ads, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To block commission for affiliates on sales that get recorded via Google ads, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (3806).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Block Google Ads section.
 

@@ -6,9 +6,9 @@
 The conversion preference order option lets you set the priority order for various conversion sources/tests for attributing sales. You can specify which conversion sources or tests should be preferred while determining how sales get attributed.
 {% endhint %}
 
-To set the conversion preference order, go to the **Advanced** section of the **Settings** tab in the GoAffPro admin panel.
+To set the conversion preference order, go to the **Tracking & Attribution** section of the **Settings** tab in the GoAffPro admin panel.
 
-<figure><img src="../../../.gitbook/assets/image (3806).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the **Conversion Preference Order** section.
 

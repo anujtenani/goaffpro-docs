@@ -2,9 +2,9 @@
 
 **GoAffPro** provides you with the option to set up the order processing delay for new orders.&#x20;
 
-To set up the order processing delay for new orders, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To set up the order processing delay for new orders, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (4028).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Order processing delay section.&#x20;
 

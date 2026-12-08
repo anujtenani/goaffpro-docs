@@ -24,8 +24,8 @@ The **Conversion Preference Order** option allows you to set the preference orde
 
 <figure><img src="../../../.gitbook/assets/image (1796).png" alt=""><figcaption><p>Conversion Preference Order</p></figcaption></figure>
 
-{% content-ref url="../../../program-settings/advanced-settings/set-conversion-preference-order/" %}
-[set-conversion-preference-order](../../../program-settings/advanced-settings/set-conversion-preference-order/)
+{% content-ref url="../../../program-settings/tracking-and-attribution-settings/set-conversion-preference-order/" %}
+[set-conversion-preference-order](../../../program-settings/tracking-and-attribution-settings/set-conversion-preference-order/)
 {% endcontent-ref %}
 
 ### Customer cookie consent
@@ -34,8 +34,8 @@ The **Customer cookie consent** option allows you to configure the loading of th
 
 <figure><img src="../../../.gitbook/assets/image (14).png" alt=""><figcaption><p>Customer cookie consent</p></figcaption></figure>
 
-{% content-ref url="../../../program-settings/advanced-settings/configure-cookie-consent.md" %}
-[configure-cookie-consent.md](../../../program-settings/advanced-settings/configure-cookie-consent.md)
+{% content-ref url="../../../program-settings/cookie-settings/configure-cookie-consent.md" %}
+[configure-cookie-consent.md](../../../program-settings/cookie-settings/configure-cookie-consent.md)
 {% endcontent-ref %}
 
 ### Cart based tracking
@@ -44,8 +44,8 @@ The **Cart based tracking** option allows you to add tracking to the cart metada
 
 ![Cart based tracking](<../../../.gitbook/assets/image (2000).png>)
 
-{% content-ref url="../../../program-settings/advanced-settings/enable-cart-based-tracking.md" %}
-[enable-cart-based-tracking.md](../../../program-settings/advanced-settings/enable-cart-based-tracking.md)
+{% content-ref url="../../../program-settings/cookie-settings/enable-cart-based-tracking.md" %}
+[enable-cart-based-tracking.md](../../../program-settings/cookie-settings/enable-cart-based-tracking.md)
 {% endcontent-ref %}
 
 ### **Blocked IP/Origins**
@@ -54,8 +54,8 @@ The **Blocked Origins** option allows you to block commissions when the click or
 
 ![Blocked IP/Origins](<../../../.gitbook/assets/image (1586).png>)
 
-{% content-ref url="../../../program-settings/advanced-settings/block-commission-from-domains.md" %}
-[block-commission-from-domains.md](../../../program-settings/advanced-settings/block-commission-from-domains.md)
+{% content-ref url="../../../program-settings/tracking-and-attribution-settings/block-commission-from-domains.md" %}
+[block-commission-from-domains.md](../../../program-settings/tracking-and-attribution-settings/block-commission-from-domains.md)
 {% endcontent-ref %}
 
 ### Block Google Ads
@@ -64,8 +64,8 @@ The **Block Google Ads** feature allows you to block sales that come in after a 
 
 <figure><img src="../../../.gitbook/assets/image (3424).png" alt=""><figcaption><p>Block Google Ads</p></figcaption></figure>
 
-{% content-ref url="../../../program-settings/advanced-settings/block-commission-from-google-ads.md" %}
-[block-commission-from-google-ads.md](../../../program-settings/advanced-settings/block-commission-from-google-ads.md)
+{% content-ref url="../../../program-settings/tracking-and-attribution-settings/block-commission-from-google-ads.md" %}
+[block-commission-from-google-ads.md](../../../program-settings/tracking-and-attribution-settings/block-commission-from-google-ads.md)
 {% endcontent-ref %}
 
 ### Click to conversion window
@@ -74,8 +74,8 @@ The **Click to conversion window** option allows you to set the time frame in wh
 
 <figure><img src="../../../.gitbook/assets/image (102).png" alt=""><figcaption><p>Click to conversion window</p></figcaption></figure>
 
-{% content-ref url="../../../program-settings/advanced-settings/set-click-to-conversion-window.md" %}
-[set-click-to-conversion-window.md](../../../program-settings/advanced-settings/set-click-to-conversion-window.md)
+{% content-ref url="../../../program-settings/tracking-and-attribution-settings/set-click-to-conversion-window.md" %}
+[set-click-to-conversion-window.md](../../../program-settings/tracking-and-attribution-settings/set-click-to-conversion-window.md)
 {% endcontent-ref %}
 
 ### Order Processing Delay
@@ -84,8 +84,8 @@ The **Order processing delay** option allows you to postpone the processing time
 
 <figure><img src="../../../.gitbook/assets/image (4012).png" alt=""><figcaption><p>Order processing delay</p></figcaption></figure>
 
-{% content-ref url="../../../program-settings/advanced-settings/setup-order-processing-delay.md" %}
-[setup-order-processing-delay.md](../../../program-settings/advanced-settings/setup-order-processing-delay.md)
+{% content-ref url="../../../program-settings/tracking-and-attribution-settings/setup-order-processing-delay.md" %}
+[setup-order-processing-delay.md](../../../program-settings/tracking-and-attribution-settings/setup-order-processing-delay.md)
 {% endcontent-ref %}
 
 ### Affiliate Conflict Resolution
@@ -94,8 +94,8 @@ The **Affiliate Conflict Resolution** option lets you decide which affiliate wil
 
 ![Affiliate Conflict Resolution](<../../../.gitbook/assets/Annotation 2019-12-05 044918.png>)
 
-{% content-ref url="../../../program-settings/advanced-settings/affiliate-conflict-resolution.md" %}
-[affiliate-conflict-resolution.md](../../../program-settings/advanced-settings/affiliate-conflict-resolution.md)
+{% content-ref url="../../../program-settings/cookie-settings/affiliate-conflict-resolution.md" %}
+[affiliate-conflict-resolution.md](../../../program-settings/cookie-settings/affiliate-conflict-resolution.md)
 {% endcontent-ref %}
 
 ### Cost of Goods deduction

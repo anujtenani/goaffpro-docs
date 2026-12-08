@@ -31,7 +31,7 @@ This will open up the Settings section.
 * [Profile Information](change-affiliates-profile-information.md)
 * [Withholding Tax Rate](set-affiliates-withholding-tax-rate.md)
 * [Account Settings](change-affiliates-password-and-email-address.md)
-* [Cookie Duration](../../../program-settings/set-cookie-duration/set-cookie-duration-for-affiliate.md)
+* [Cookie Duration](../../../program-settings/cookie-settings/set-cookie-duration/set-cookie-duration-for-affiliate.md)
 * [Notification Preferences](set-affiliates-notification-preferences.md)
 * [S2S callback](send-s2s-callback.md)
 * [Manage other affiliates](set-affiliate-manager.md)

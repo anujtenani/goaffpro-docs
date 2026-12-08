@@ -2,9 +2,9 @@
 
 **GoAffPro** provides you with the option to set up rule-based tracking for sales.&#x20;
 
-To set up rule-based tracking for sales, go to the **Royalties (Fixed commissions)** section in the **Commissions** tab of the GoAffPro admin panel.&#x20;
+To set up rule-based tracking for sales, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image (3445).png" alt=""><figcaption><p>Commissions > Royalties (Fixed commissions)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Rule based tracking section.
 

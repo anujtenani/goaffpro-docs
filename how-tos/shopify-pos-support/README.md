@@ -72,6 +72,6 @@
 
 **Here is the guide for creating rule based tracking to map the POS machine location ID to the affiliate:**&#x20;
 
-{% content-ref url="../../affiliate-commissions/advanced-settings/setup-rule-based-tracking-for-sales/" %}
-[setup-rule-based-tracking-for-sales](../../affiliate-commissions/advanced-settings/setup-rule-based-tracking-for-sales/)
+{% content-ref url="../../program-settings/tracking-and-attribution-settings/setup-rule-based-tracking-for-sales/" %}
+[setup-rule-based-tracking-for-sales](../../program-settings/tracking-and-attribution-settings/setup-rule-based-tracking-for-sales/)
 {% endcontent-ref %}

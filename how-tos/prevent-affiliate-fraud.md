@@ -50,8 +50,8 @@ For example: To block the tracking of affiliate traffic from Facebook, you can a
 
 <figure><img src="../.gitbook/assets/Screenshot 2023-02-04 173019.png" alt=""><figcaption><p>Use the Blocked IP/Origins option</p></figcaption></figure>
 
-{% content-ref url="../program-settings/advanced-settings/block-commission-from-domains.md" %}
-[block-commission-from-domains.md](../program-settings/advanced-settings/block-commission-from-domains.md)
+{% content-ref url="../program-settings/tracking-and-attribution-settings/block-commission-from-domains.md" %}
+[block-commission-from-domains.md](../program-settings/tracking-and-attribution-settings/block-commission-from-domains.md)
 {% endcontent-ref %}
 
 ### **Use the Block Google Ads option**
@@ -62,8 +62,8 @@ Google ad clicks happen when an affiliate buys keywords for your store on Google
 
 <figure><img src="../.gitbook/assets/Screenshot 2024-02-05 1651433.png" alt=""><figcaption><p>Use the Block Google Ads option</p></figcaption></figure>
 
-{% content-ref url="../program-settings/advanced-settings/block-commission-from-google-ads.md" %}
-[block-commission-from-google-ads.md](../program-settings/advanced-settings/block-commission-from-google-ads.md)
+{% content-ref url="../program-settings/tracking-and-attribution-settings/block-commission-from-google-ads.md" %}
+[block-commission-from-google-ads.md](../program-settings/tracking-and-attribution-settings/block-commission-from-google-ads.md)
 {% endcontent-ref %}
 
 **Furthermore, our system is immune to various affiliate marketing fraud tactics such as cookie stuffing or cookie injections. Our referral cookies are set as first-party and store domain-scoped cookies, thereby eliminating such fraudulent activities.**

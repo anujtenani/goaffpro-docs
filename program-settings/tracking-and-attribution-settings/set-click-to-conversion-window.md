@@ -6,9 +6,9 @@
 The Click-to-Conversion window option allows you to set a timeframe during which a referred customer must make a purchase for the affiliate to receive credit for that sale. It can help in preventing fraud, such as cookie stuffing on the order confirmation page through browser extensions.
 {% endhint %}
 
-To set the click to conversion window, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To set the click to conversion window, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (3806).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Click to conversion window section.
 
