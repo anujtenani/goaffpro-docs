@@ -8,19 +8,19 @@ The referral code style option allows you to customize how referral codes are ge
 
 To set the referral link style for affiliates, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4059).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Referral link section.
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4060).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Now, click on the **Referral Link Style** option.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-01-23 115040 (3).png" alt=""><figcaption><p>Click on the Referral Link Style option</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-08 204345.png" alt=""><figcaption><p>Click on the Referral Link Style option</p></figcaption></figure>
 
 This will open up the Referral Code Style window.
 
-<figure><img src="../../.gitbook/assets/image (3422).png" alt=""><figcaption><p>Referral Code Style</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4062).png" alt=""><figcaption><p>Referral Code Style</p></figcaption></figure>
 
 Here, select the referral code style.
 
@@ -33,15 +33,15 @@ Here, select the referral code style.
 | **Dictionary Words** | https://example.com/?ref=crazyowl  https://example.com/?ref=coldrooster  |
 | **Custom Style**     | Use tags to customize the referral code of affiliates                    |
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-01-23 131318.png" alt=""><figcaption><p>Select the referral code style</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-08 204348.png" alt=""><figcaption><p>Select the referral code style</p></figcaption></figure>
 
 After this, click on **Submit**.
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-01-23 131336 (1).png" alt=""><figcaption><p>Click on Submit</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-08 204352.png" alt=""><figcaption><p>Click on Submit</p></figcaption></figure>
 
 The new referral code style will be set for affiliates.&#x20;
 
-<figure><img src="../../.gitbook/assets/Screenshot 2024-01-23 131347.png" alt=""><figcaption><p>The referral code style will be set</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4061).png" alt=""><figcaption><p>The referral code style will be set</p></figcaption></figure>
 
 The new referral code style will be applied for new affiliate registrations.
 
