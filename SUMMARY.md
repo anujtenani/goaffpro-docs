@@ -14,7 +14,7 @@
   * [Pricing FAQ](pricing/pricing-faq.md)
 * [FAQ](frequently-asked-questions.md)
 
-## How-To's
+## <i class="fa-question">:question:</i> How-To's
 
 * [Test Affiliate Sales](how-tos/testing-the-affiliate-sales.md)
 * [Paying Affiliates](how-tos/paying-affiliates.md)
@@ -60,7 +60,7 @@
     * [CartX Integration](how-tos/manual-integration/custom-sdk-integration/cartx-integration.md)
 * [WooCommerce Cloudflare IP Rules](how-tos/woocommerce-cloudflare-ip-rules.md)
 
-## Affiliate Commissions
+## <i class="fa-hand-holding-circle-dollar">:hand-holding-circle-dollar:</i> Affiliate Commissions
 
 * [Set Default Commission for Program](affiliate-commissions/set-commission-for-program/README.md)
   * [Apply Flat Commission on Entire Order](affiliate-commissions/set-commission-for-program/apply-flat-commission-on-entire-order.md)
@@ -142,7 +142,7 @@
     * [Setup Rule Based Royalties with Product Vendor](affiliate-commissions/advanced-settings/setup-rule-based-royalties/setup-rule-based-royalties-with-product-vendor.md)
   * [Commission on Subscription Renewals](affiliate-commissions/advanced-settings/commission-on-subscription-renewals.md)
 
-## Affiliate Coupons
+## <i class="fa-badge-percent">:badge-percent:</i> Affiliate Coupons
 
 * [Assign Coupons to Affiliates](affiliate-coupons/assign-coupon-to-affiliate/README.md)
   * [Assign Custom Coupons](affiliate-coupons/assign-coupon-to-affiliate/assign-custom-coupons/README.md)
@@ -203,7 +203,7 @@
   * [Delete Coupon from GoAffPro App Code](affiliate-coupons/advanced-settings/delete-coupon-from-goaffpro-app-code.md)
   * [Allow Affiliates to Customize Coupon Codes](affiliate-coupons/advanced-settings/allow-affiliates-to-customize-coupon-codes.md)
 
-## Program Management
+## <i class="fa-briefcase">:briefcase:</i> Program Management
 
 * [Manage Affiliates](program-management/manage-affiliates/README.md)
   * [Customize All Affiliates Table](program-management/manage-affiliates/customize-all-affiliates-table.md)
@@ -284,7 +284,7 @@
 * [View Program Analytics](program-management/view-program-analytics/README.md)
   * [Create Custom Leaderboard](program-management/view-program-analytics/create-custom-leaderboard.md)
 
-## Affiliate Payments
+## <i class="fa-money-bill">:money-bill:</i> Affiliate Payments
 
 * [View Pending Payouts](affiliate-payments/view-pending-payouts/README.md)
   * [Setup Payout Filter](affiliate-payments/view-pending-payouts/setup-payout-filter.md)
@@ -326,7 +326,7 @@
   * [PayPal Payout Payments](affiliate-payments/mark-affiliate-payments-as-paid/pay-affiliates-using-paypal-payouts.md)
   * [Pay Affiliates with Store Discount Coupons](affiliate-payments/mark-affiliate-payments-as-paid/pay-affiliates-with-store-discount-coupons.md)
 
-## Affiliate Rewards
+## <i class="fa-sack-dollar">:sack-dollar:</i> Affiliate Rewards
 
 * [Set Target for Affiliates](affiliate-rewards/set-target-for-affiliates/README.md)
   * [Test Target Bonus](affiliate-rewards/set-target-for-affiliates/test-target-bonus.md)
@@ -336,7 +336,7 @@
   * [View Signup Bonuses](affiliate-rewards/setup-signup-bonus-for-affiliates/view-given-signup-bonuses.md)
 * [Setup Recurring Bonus for Affiliates](affiliate-rewards/setup-recurring-bonus-for-affiliates.md)
 
-## Multi Level Affiliate Network
+## <i class="fa-users">:users:</i> Multi Level Affiliate Network
 
 * [Enable Multi-Level Marketing](multi-level-affiliate-network/enable-multi-level-marketing/README.md)
   * [Setup Levels and Commissions](multi-level-affiliate-network/enable-multi-level-marketing/setup-levels-and-commissions.md)
@@ -363,7 +363,7 @@
   * [Disable Affiliate from Recruiting](multi-level-affiliate-network/view-affiliate-mlm-network/disable-affiliate-from-recruiting-sub-affiliates.md)
 * [Set Default Network Link](multi-level-affiliate-network/set-default-network-link.md)
 
-## Affiliate Email
+## <i class="fa-envelope">:envelope:</i> Affiliate Email
 
 * [Set Contact Email](affiliate-email/change-merchant-name-and-email-address.md)
 * [Set Notification Email Address](affiliate-email/set-notification-email-address/README.md)
@@ -384,7 +384,7 @@
   * [Quick Email](affiliate-email/setup-email-marketing-campaigns/send-email-to-affiliates/README.md)
     * [Attach Files to Email](affiliate-email/setup-email-marketing-campaigns/send-email-to-affiliates/attach-files-to-email.md)
 
-## Affiliate Portal Customization
+## <i class="fa-palette">:palette:</i> Affiliate Portal Customization
 
 * [Affiliate Portal Profile](affiliate-portal-customization/affiliate-portal-profile/README.md)
   * [Setup Store Currency](affiliate-portal-customization/affiliate-portal-profile/setup-store-currency.md)
@@ -461,7 +461,7 @@
   * [CSS Customizations](affiliate-portal-customization/advanced-customization/css-customizations/README.md)
     * [Affiliate Portal Dark Theme](affiliate-portal-customization/advanced-customization/css-customizations/affiliate-portal-dark-theme.md)
 
-## Program Settings
+## <i class="fa-gear">:gear:</i> Program Settings
 
 * [Manage Affiliate Registrations](program-settings/manage-affiliate-registrations/README.md)
   * [Disable Affiliate Registrations](program-settings/manage-affiliate-registrations/disable-affiliate-registrations.md)
@@ -627,7 +627,7 @@
 * [Download Data Reports](program-settings/download-data-reports/README.md)
   * [Setup Timezone](program-settings/download-data-reports/setup-timezone.md)
 
-## GoAffPro Platform <a href="#goaffpro" id="goaffpro"></a>
+## <i class="fa-sitemap">:sitemap:</i> GoAffPro Platform <a href="#goaffpro" id="goaffpro"></a>
 
 * [Admin Panel](goaffpro/admin-panel/README.md)
   * [Dashboard](goaffpro/admin-panel/dashboard.md)
@@ -697,7 +697,7 @@
 * [Changelog](goaffpro/changelog.md)
 * [Refer and Earn](goaffpro/refer-and-earn.md)
 
-## Getting Started for Affiliates <a href="#getting-started-for-affiliates-1" id="getting-started-for-affiliates-1"></a>
+## <i class="fa-sparkles">:sparkles:</i> Getting Started for Affiliates <a href="#getting-started-for-affiliates-1" id="getting-started-for-affiliates-1"></a>
 
 * [Get Started](getting-started-for-affiliates-1/getting-started-for-affiliates/README.md)
   * [Using Your Dashboard](getting-started-for-affiliates-1/getting-started-for-affiliates/using-your-dashboard.md)
@@ -710,7 +710,7 @@
   * [Advanced Tabs](getting-started-for-affiliates-1/getting-started-for-affiliates/advanced-tabs.md)
 * [Quick Guide for Affiliates](getting-started-for-affiliates-1/quick-guide-for-affiliates.md)
 
-## GDPR Compliance
+## <i class="fa-book-section">:book-section:</i> GDPR Compliance
 
 * [GoAffPro GDPR Compliance Information](gdpr-compliance/goaffpro.md)
 

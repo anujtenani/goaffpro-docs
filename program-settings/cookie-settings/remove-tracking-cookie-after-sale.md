@@ -17,3 +17,7 @@ Now, enable the "**Remove tracking after order**" toggle.&#x20;
 When you enable the option to remove the tracking cookie after an order is placed, the tracking cookie will automatically be removed after a customer has placed an order (using an affiliate referral).
 
 <figure><img src="../../.gitbook/assets/image (4045).png" alt=""><figcaption></figcaption></figure>
+
+{% embed url="https://youtu.be/BIEHjYv8Tb8" %}
+Remove Tracking Cookie After Sale
+{% endembed %}
