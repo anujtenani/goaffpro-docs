@@ -3,7 +3,7 @@
 The **Tracking & Attribution** settings section lets you set up and configure tracking/attribution settings for your program. This includes options such as:
 
 * [Referral Link Configuration](../referral-link-configuration/)
-* Cookie Settings
+* [Cookie Settings](../cookie-settings/)
 * [Conversion Preference Order](set-conversion-preference-order/)
 * [Rule Based Tracking](setup-rule-based-tracking-for-sales/)
 * [Block IP/Origins](block-commission-from-domains.md)

@@ -2,25 +2,25 @@
 
 **GoAffPro** provides you with the option to set the affiliate conflict resolution.&#x20;
 
-To set the affiliate conflict resolution, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To set the affiliate conflict resolution, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (3806).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4042).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
-Here, go to the Affiliate Conflict Resolution section.
+Here, go to the Cookie section.
 
-![Affiliate Conflict Resolution](<../../.gitbook/assets/image (2214).png>)
+<figure><img src="../../.gitbook/assets/image (4069).png" alt=""><figcaption><p>Cookie</p></figcaption></figure>
 
-Now, select the affiliate who you want to credit for the referral sale if the customer comes to the store using two different affiliate links.
+Now, select the affiliate you want to credit for the referral sale if the customer comes to the store using two different affiliate links.
 
 {% hint style="info" %}
 The credit for the referral sale is set by default to the last affiliate whose referral link was used by the customer to visit the store.
 {% endhint %}
 
-![Select the affiliate who will be credited for the sale](<../../.gitbook/assets/Annotation 2020-06-22 112927.png>)
+<figure><img src="../../.gitbook/assets/Screenshot 2026-12-14 2001412114.png" alt=""><figcaption><p>Select the affiliate who will be credited for the sale</p></figcaption></figure>
 
-With the "The first affiliate" option, the first affiliate whose referral link was used by the customer to visit the store will be credited with the sale.
+With the "**The first affiliate**" option, the first affiliate whose referral link was used by the customer to visit the store will be credited with the sale.
 
-![](<../../.gitbook/assets/image (2071).png>)
+<figure><img src="../../.gitbook/assets/image (4072).png" alt=""><figcaption></figcaption></figure>
 
 <details>
 
@@ -38,7 +38,7 @@ If the affiliate conflict resolution is configured to:
 
 **Example #2**
 
-If a customer visits using affiliate A's link > closes the browser > visits back using affiliate B's link, and places the order.
+If a customer visits using affiliate A's link > closes the browser > returns using affiliate B's link and places the order.
 
 If the affiliate conflict resolution is configured to:
 

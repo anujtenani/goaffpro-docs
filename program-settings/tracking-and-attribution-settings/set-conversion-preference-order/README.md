@@ -29,3 +29,7 @@ After this, the preference order of conversion tests will be saved for the sale 
 {% embed url="https://www.youtube.com/watch?v=KfZm4o2yApM&feature=youtu.be" %}
 Set Conversion Preference Order
 {% endembed %}
+
+{% embed url="https://youtu.be/KfZm4o2yApM?si=xgjgppfqLUVtyM5m" %}
+Set Conversion Preference Order
+{% endembed %}
