@@ -4,7 +4,7 @@
 
 To disable the conversion test, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Conversion Preference Order section.
 

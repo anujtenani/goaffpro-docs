@@ -8,7 +8,7 @@ The conversion preference order option lets you set the priority order for vario
 
 To set the conversion preference order, go to the **Tracking & Attribution** section of the **Settings** tab in the GoAffPro admin panel.
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the **Conversion Preference Order** section.
 

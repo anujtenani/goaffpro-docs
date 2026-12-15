@@ -671,6 +671,7 @@
     * [Payments](goaffpro/admin-panel/settings/payments.md)
     * [Extras](goaffpro/admin-panel/settings/extras.md)
     * [Integrations](goaffpro/admin-panel/settings/integrations.md)
+    * [Tracking & Attribution](goaffpro/admin-panel/settings/tracking-and-attribution.md)
     * [Developer](goaffpro/admin-panel/settings/developer.md)
     * [Advanced](goaffpro/admin-panel/settings/advanced.md)
     * [Reports](goaffpro/admin-panel/settings/reports.md)

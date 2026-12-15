@@ -6,9 +6,9 @@ description: For Shopify & Wix platform users only
 
 **GoAffPro** provides you with the option to give commission to affiliates on subscription renewals.
 
-To give commission to affiliates on subscription renewals, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.&#x20;
+To give commission to affiliates on subscription renewals, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (269).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Conversion Preference Order section.&#x20;
 

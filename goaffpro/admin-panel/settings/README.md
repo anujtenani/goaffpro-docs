@@ -6,7 +6,7 @@ description: GoAffPro Admin Page > Settings > Settings
 
 The **Settings** tab in the admin panel allows you to adjust the settings of your affiliate program. It includes various sections with options that you can modify and edit as needed for your affiliate program.
 
-<figure><img src="../../../.gitbook/assets/image (4) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Settings</p></figcaption></figure>
 
 ### General
 
@@ -85,7 +85,7 @@ Here, you can enable options such as targets, customer-affiliate connections, me
 
 ### Integrations&#x20;
 
-You can integrate GoAffPro with third-party apps to enhance affiliate management, sync affiliate data with email marketing services, and register affiliates as customers in your store. Add Captcha to the signup page for security and integrate PayPal Payouts to send payments to affiliates directly within the app.
+You can integrate GoAffPro with **third-party apps** to enhance affiliate management, sync affiliate data with email marketing services, and register affiliates as customers in your store. Add Captcha to the signup page for security and integrate PayPal Payouts to send payments to affiliates directly within the app.
 
 * PayPal Payouts
 * Captcha
@@ -117,9 +117,38 @@ You can integrate GoAffPro with third-party apps to enhance affiliate management
 [integrations.md](integrations.md)
 {% endcontent-ref %}
 
+### Tracking & Attribution
+
+Here, configure your program's **tracking and attribution** settings. This includes referral link options such as default referral link, referral link style, referral link parameters, and automatic referral link shortening. You can configure affiliate tracking cookies, enable cart-level tracking, and manage affiliate conflict resolution settings. Additionally, set up the conversion preference order, rule-based tracking for sales, and block sales or commissions by IP/origin or Google Ads.
+
+* Referral link
+  * Default Referral Link
+  * Auto ref linking
+  * Multiple Referral Codes
+  * Referral Link Style
+  * Referral Link Identifiers
+  * Referral Link Parameters
+  * Generate Shortened Links
+* Cookie
+  * Cookie Duration
+  * Remove tracking after order
+  * Cart based tracking
+  * Customer cookie consent
+  * Affiliate conflict resolution
+* Conversion Preference Order
+* Rule based tracking
+* Blocked IP/Origins
+* Block Google Ads
+* Click to conversion window
+* Order processing delay
+
+{% content-ref url="tracking-and-attribution.md" %}
+[tracking-and-attribution.md](tracking-and-attribution.md)
+{% endcontent-ref %}
+
 ### Developer
 
-Here, you can set up development features such as adding webhooks, generating access tokens for custom integrations, debugging referral link tracking, custom JavaScript, and more.
+Here, you can set up **development features** such as adding webhooks, generating access tokens for custom integrations, debugging referral link tracking, custom JavaScript, and more.
 
 * Webhooks
 * Access Tokens

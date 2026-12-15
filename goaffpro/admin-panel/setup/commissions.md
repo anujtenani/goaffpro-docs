@@ -121,9 +121,8 @@ Referral Commissions
 
 * **Royalties Commissions**
 * **Rule based royalties**
-* **Rule based tracking**
 
-![Royalties (Fixed Commissions)](<../../../.gitbook/assets/image (2149).png>)
+<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Royalties</p></figcaption></figure>
 
 #### **Royalties Commissions**
 
@@ -167,49 +166,6 @@ You can select different rules here, set the matching value, commission rate, an
 
 {% content-ref url="../../../affiliate-commissions/advanced-settings/setup-rule-based-royalties/" %}
 [setup-rule-based-royalties](../../../affiliate-commissions/advanced-settings/setup-rule-based-royalties/)
-{% endcontent-ref %}
-
-#### **Rule Based Tracking**
-
-You can also set up a **rule based tracking for sales**. Here, you can set up conditions for attributing a sale to an affiliate.  To set up a rule based tracking, click on **New rule**. Here you can select the condition, set the match value, and select the affiliate (to whom the sale will be attributed).
-
-![Rule based tracking](<../../../.gitbook/assets/image (2908).png>)
-
-Here, you can select different conditions, set the matching value, and select the affiliate. After this, click on **Submit**.&#x20;
-
-<details>
-
-<summary>Rules Available</summary>
-
-* Order value is >=
-* Order value is <=
-* Customer Shipping State
-* Customer Postal Code (Zip Code)
-* Customer Shipping Country
-* Total quantity of items is >=
-* Total quantity of items is <=
-* First Time Customer
-* Old/Recurring Customer
-* Coupon code matches
-* Customer email matches
-* Customer tag matches
-* Order tag matches
-* Order source
-* Point of sale Source ID
-* Payment gateway matches
-* Sub ID
-* Product name
-* Product SKU
-* Product Vendor
-* Landing Page URL
-* Referring Page URL
-
-</details>
-
-<figure><img src="../../../.gitbook/assets/image (3668).png" alt=""><figcaption><p>Select condition</p></figcaption></figure>
-
-{% content-ref url="../../../program-settings/tracking-and-attribution-settings/setup-rule-based-tracking-for-sales/" %}
-[setup-rule-based-tracking-for-sales](../../../program-settings/tracking-and-attribution-settings/setup-rule-based-tracking-for-sales/)
 {% endcontent-ref %}
 
 ### Commission Modifiers

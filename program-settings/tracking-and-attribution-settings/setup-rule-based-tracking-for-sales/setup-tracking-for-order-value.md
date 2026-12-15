@@ -4,7 +4,7 @@
 
 To set up the rule based tracking for order value, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Rule based tracking section.
 

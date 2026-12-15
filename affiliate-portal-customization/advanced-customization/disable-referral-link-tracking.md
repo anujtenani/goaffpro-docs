@@ -6,9 +6,9 @@
 The tracking modes option allows you to disable referral link tracking. If disabled, sales made using affiliate referral links will not get tracked.&#x20;
 {% endhint %}
 
-To disable the referral link tracking, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To disable the referral link tracking, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (3881).png" alt=""><figcaption><p>Settings > Advanced</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Conversion Preference Order section.
 

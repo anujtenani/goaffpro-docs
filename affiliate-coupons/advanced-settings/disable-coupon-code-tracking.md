@@ -6,9 +6,9 @@
 The tracking modes option allows you to disable coupon code tracking. If disabled, sales made using affiliate coupons will not get tracked.&#x20;
 {% endhint %}
 
-To disable the coupon code tracking, go to the **Advanced** section in the **Settings** tab of the GoAffPro admin panel.
+To disable the coupon code tracking, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image (3883).png" alt=""><figcaption><p>Look and Feel > Affiliate Dashboard</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Conversion Preference Order section.
 

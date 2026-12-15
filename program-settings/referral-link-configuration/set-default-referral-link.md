@@ -10,11 +10,11 @@ For example, if you want all affiliate links to direct to a specific product pag
 
 To set the default referral link for affiliates, go to the **Tracking & Attribution** section in the **Settings** tab of the GoAffPro admin panel.&#x20;
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Here, go to the Referral link section.
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Now, click on the **Default Referral Link** option.
 

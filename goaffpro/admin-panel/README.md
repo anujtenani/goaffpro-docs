@@ -71,6 +71,7 @@ description: Navigate the admin panel of the GoAffPro app
 * [Payments](settings/payments.md)
 * [Extras](settings/extras.md)
 * [Integrations](settings/integrations.md)
+* [Tracking & Attribution](settings/tracking-and-attribution.md)
 * [Developer](settings/developer.md)
 * [Advanced](settings/advanced.md)
 * [Reports](settings/reports.md)

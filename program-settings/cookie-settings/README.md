@@ -11,7 +11,7 @@ The **Tracking & Attribution** settings section lets you configure the affiliate
 
 Go to the **Settings** > **Tracking & Attribution** section of the GoAffPro admin panel.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Now, go to the **Cookie** section. Here, you can configure the cookie and tracking settings for your program.&#x20;
 
