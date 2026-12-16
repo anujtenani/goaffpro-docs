@@ -6,7 +6,7 @@ description: GoAffPro Admin Page > Settings > Integrations
 
 The **Integrations** section can be used to integrate third-party apps with GoAffPro. These include PayPal, Klaviyo, MailChimp, and more.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image (4015).png" alt=""><figcaption><p>Settings > Integrations</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4074).png" alt=""><figcaption><p>Settings > Integrations</p></figcaption></figure>
 
 ### **PayPal Payouts**
 

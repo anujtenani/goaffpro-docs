@@ -34,7 +34,7 @@ The coupon code is valid for a limited time, after which it automatically refres
 
 ### Enable Conversion Details for the All Sales table
 
-Go to the Sales > All Sales section > Click on Settings > Select Conversion Details > Click on **Save**. The conversion details column will display the conversion summary of the sale. It will help detect traffic generated via unauthorized means like Google CPC ads and take appropriate action.
+Go to the Sales section > Click on Settings > Select Conversion Details > Click on **Save**. The conversion details column will display the conversion summary of the sale. It will help detect traffic generated via unauthorized means like Google CPC ads and take appropriate action.
 
 <figure><img src="../.gitbook/assets/Screenshot 2023-02-04 172648.png" alt=""><figcaption><p>Conversion Details for All Sales table</p></figcaption></figure>
 
@@ -44,7 +44,7 @@ Go to the Sales > All Sales section > Click on Settings > Select Conversion Deta
 
 ### Use the Blocked IP/Origins option
 
-To block traffic from unapproved websites/domains, you can use the Blocked IP/Origins option from the Settings > Advanced section. Here, you can enter the URL of the website/domain from where you want to block commissions/tracking.
+To block traffic from unapproved websites/domains, you can use the Blocked IP/Origins option from the Settings > Tracking & Attribution section. Here, you can enter the URL of the website/domain from where you want to block commissions/tracking.
 
 For example: To block the tracking of affiliate traffic from Facebook, you can add Facebook (https://www.facebook.com/) in the Blocked Origins/Domains section.
 
@@ -56,7 +56,7 @@ For example: To block the tracking of affiliate traffic from Facebook, you can a
 
 ### **Use the Block Google Ads option**
 
-To block referral sales made via Google ads, you can use the Block Google Ads option from the Settings > Advanced section. Here, you can set the app to reject sales made via Google ad clicks.&#x20;
+To block referral sales made via Google ads, you can use the Block Google Ads option from the Settings > Tracking & Attribution section. Here, you can set the app to reject sales made via Google ad clicks.&#x20;
 
 Google ad clicks happen when an affiliate buys keywords for your store on Google ads, converting your organic customers into referrals. This means that when a customer searches for your store on Google, clicks on the affiliate's ad, and ends up on your site, it is considered a Google ad click.
 

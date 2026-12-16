@@ -6,7 +6,7 @@ description: GoAffPro Admin Panel > Settings > Reports
 
 **Reports** section can be used to view and download reports on affiliates, sales, payouts, and more.
 
-<figure><img src="../../../.gitbook/assets/image (104).png" alt=""><figcaption><p>Settings > Reports</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4079).png" alt=""><figcaption><p>Settings > Reports</p></figcaption></figure>
 
 The types of data reports, that you can download are:
 
@@ -21,7 +21,8 @@ The types of data reports, that you can download are:
 * Connected Customer
 * Party/Event report
 * W9 report
-* W9 report
+* T4A report
+* W8 report
 * Transactions log
 * Leads
 

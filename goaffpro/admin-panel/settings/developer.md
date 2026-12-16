@@ -6,7 +6,7 @@ description: GoAffPro Admin Panel > Settings > Developer
 
 The **Developer** section can be used to set up development features, such as webhooks, generating access tokens for custom integrations, debugging referral link tracking, custom JavaScript, and more.
 
-<figure><img src="../../../.gitbook/assets/image (8).png" alt=""><figcaption><p>Settings > Developer</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4075).png" alt=""><figcaption><p>Settings > Developer</p></figcaption></figure>
 
 ### Webhooks
 

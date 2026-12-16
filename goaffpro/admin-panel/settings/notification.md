@@ -6,7 +6,7 @@ description: GoAffPro Admin Panel > Settings > Notifications
 
 In the **Notifications** section, you can set up email notifications for both the merchant and affiliates. You also have the option to customize the templates of the notification email.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image (3654).png" alt=""><figcaption><p>Settings > Notifications</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4084).png" alt=""><figcaption><p>Settings > Notifications</p></figcaption></figure>
 
 ### Contact Email
 

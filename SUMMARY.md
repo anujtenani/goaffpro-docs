@@ -717,6 +717,10 @@
 
 ## Other Apps
 
+```yaml
+hidden: true
+```
+
 * [UX Bundle Loyalty & Rewards App](other-apps/ux-bundle-loyalty-and-rewards-app/README.md)
   * [Admin Panel](other-apps/ux-bundle-loyalty-and-rewards-app/admin-panel/README.md)
     * [Dashboard](other-apps/ux-bundle-loyalty-and-rewards-app/admin-panel/dashboard.md)

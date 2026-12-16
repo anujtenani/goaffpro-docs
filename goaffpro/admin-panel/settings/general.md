@@ -6,7 +6,7 @@ description: GoAffPro Admin Panel > Settings > General
 
 In the **General** section, you can set up and customize basic options such as affiliate registrations, referral sales settings, cookie duration, etc.
 
-<figure><img src="../../../.gitbook/assets/image (3847).png" alt=""><figcaption><p>Settings > General</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Settings > General</p></figcaption></figure>
 
 ### Affiliate Registrations
 
