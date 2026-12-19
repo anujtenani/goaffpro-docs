@@ -44,6 +44,6 @@ The default invoice template will look like this.&#x20;
 
 ![](<../../.gitbook/assets/image (2943).png>)
 
-{% embed url="https://youtu.be/j_IJ7srrQ-M" %}
+{% embed url="https://youtu.be/WOM4NHjEbtw" %}
 Invoices for Affiliate Payments
 {% endembed %}
