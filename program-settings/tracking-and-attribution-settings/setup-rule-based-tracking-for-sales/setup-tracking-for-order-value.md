@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Setup Tracking for Order Value
 
 **GoAffPro** provides you with the option to set up rule based tracking for order value.
@@ -14,23 +18,11 @@ Now, click on New rule.
 
 ![Click on New rule](<../../../.gitbook/assets/image (1858).png>)
 
-This will open up the New commission rule window.&#x20;
 
-![New commission rule](<../../../.gitbook/assets/image (1719).png>)
-
-Here, select the order value >= condition.&#x20;
-
-{% hint style="info" %}
-You also have the option to select the order value <= condition.&#x20;
-{% endhint %}
-
-![Select condition](<../../../.gitbook/assets/image (858).png>)
-
-Now, set the matches value.&#x20;
 
 ![Set the matches value](<../../../.gitbook/assets/image (2063).png>)
 
-After this, select the affiliate (to whom the sale will get attributed).
+After this, select the affiliate .
 
 ![Select the affiliate](<../../../.gitbook/assets/image (983).png>)
 

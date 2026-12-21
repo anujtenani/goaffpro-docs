@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Setup Tracking for Customer Location
 
 **GoAffPro** provides you with the option to set up rule based tracking for customer location.

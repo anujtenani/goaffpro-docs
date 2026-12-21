@@ -26,10 +26,6 @@ After this, the preference order of conversion tests will be saved for the sale 
 
 <figure><img src="../../../.gitbook/assets/Screenshot 2024-09-24 0023846.png" alt=""><figcaption></figcaption></figure>
 
-{% embed url="https://www.youtube.com/watch?v=KfZm4o2yApM&feature=youtu.be" %}
-Set Conversion Preference Order
-{% endembed %}
-
-{% embed url="https://youtu.be/KfZm4o2yApM?si=xgjgppfqLUVtyM5m" %}
+{% embed url="https://www.youtube.com/watch?si=xgjgppfqLUVtyM5m&v=KfZm4o2yApM&feature=youtu.be" %}
 Set Conversion Preference Order
 {% endembed %}

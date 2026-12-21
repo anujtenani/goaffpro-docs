@@ -18,7 +18,7 @@ Here in the **Bulk Tools**, enable the toggle.&#x20;
 
 After enabling, the **Bulk Tools** will appear in the admin panel.
 
-<figure><img src="../../../.gitbook/assets/image (27).png" alt=""><figcaption><p>Bulk Tools tab</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4093).png" alt=""><figcaption><p>Bulk Tools tab</p></figcaption></figure>
 
 **In the Bulk Tools section, you can perform the following bulk operations:**
 
@@ -33,11 +33,12 @@ After enabling, the **Bulk Tools** will appear in the admin panel.
 * Import customer-affiliate connections
 * Import existing customers
 * Bulk Delete Payouts
+* Bulk Update Payouts
 * Generate Payment Invoices
 * Generate 1099 NEC Forms
 * Bulk import balances
 
-<figure><img src="../../../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4094).png" alt=""><figcaption></figcaption></figure>
 
 {% content-ref url="../../../program-settings/extra-settings/use-bulk-tools.md" %}
 [use-bulk-tools.md](../../../program-settings/extra-settings/use-bulk-tools.md)

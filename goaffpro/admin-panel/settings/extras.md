@@ -194,16 +194,6 @@ You can create **manager accounts** for your affiliate program. Managers can be 
 [create-affiliate-program-manager](../../../program-settings/create-affiliate-program-manager/)
 {% endcontent-ref %}
 
-### Account owner
-
-The **Account owner** section allows you to transfer the ownership of the program to another account by changing the email address.&#x20;
-
-<figure><img src="../../../.gitbook/assets/image (103).png" alt=""><figcaption><p>Account owner</p></figcaption></figure>
-
-{% content-ref url="../../../program-settings/extra-settings/transfer-account-ownership.md" %}
-[transfer-account-ownership.md](../../../program-settings/extra-settings/transfer-account-ownership.md)
-{% endcontent-ref %}
-
 ### **Two Factor authentication**
 
 The **Two-Factor authentication** option can be used to set up a TOTP-based two-factor authentication for the app.

@@ -76,7 +76,6 @@ Here, you can enable options such as targets, customer-affiliate connections, me
 * Legal Documents
 * Manager Accounts
   * Manager only access
-* Account Owner
 * Two Factor authentication
 
 {% content-ref url="extras.md" %}

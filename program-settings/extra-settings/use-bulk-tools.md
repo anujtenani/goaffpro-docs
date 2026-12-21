@@ -4,7 +4,7 @@
 
 To use bulk tools, go to the **Bulk Tools** tab in the GoAffPro admin panel.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (128).png" alt=""><figcaption><p>Bulk Tools</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (4091).png" alt=""><figcaption><p>Bulk Tools</p></figcaption></figure>
 
 Here, click on the **bulk action**.&#x20;
 

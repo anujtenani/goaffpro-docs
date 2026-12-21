@@ -8,19 +8,19 @@ To set up rule-based tracking for sales, go to the **Tracking & Attribution** se
 
 Here, go to the Rule based tracking section.
 
-![Rule based tracking](<../../../.gitbook/assets/image (3130).png>)
+<figure><img src="../../../.gitbook/assets/image (4086).png" alt=""><figcaption><p>Rule based tracking</p></figcaption></figure>
 
 Now, enable the toggle.
 
-![Enable the toggle](<../../../.gitbook/assets/Screenshot 2021-11-29 210440.png>)
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 220833.png" alt=""><figcaption><p>Enable the toggle</p></figcaption></figure>
 
 After this, click on **New rule**.
 
-![Click on New rule](<../../../.gitbook/assets/Screenshot 2021-11-29 215336.png>)
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 220839.png" alt=""><figcaption><p>Click on New rule</p></figcaption></figure>
 
 This will open up the New commission rule window.
 
-![New commission rule](<../../../.gitbook/assets/image (1276).png>)
+<figure><img src="../../../.gitbook/assets/image (4088).png" alt=""><figcaption><p>New commission rule</p></figcaption></figure>
 
 Here, select the condition.
 
@@ -48,19 +48,45 @@ You can select different conditions, such as:&#x20;
 * Landing Page URL
 * Referring Page URL
 
-![Select the condition](<../../../.gitbook/assets/Screenshot 2021-11-29 220122.png>)
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 220843.png" alt=""><figcaption><p>Select the condition</p></figcaption></figure>
 
-For conditions such as, **Order value <=, Order value >=, Customer Shipping State/Country, Customer Postal Code (Zip Code), Coupon code, Customer email, Customer tag, Order tag, and Payment gateway**, you can set the match value and select the affiliate (to whom the sale will get attributed).&#x20;
+For conditions such as **Order value <=, Order value >=, Customer Shipping State/Country, Customer Postal Code (Zip Code), Coupon code, Customer email, Customer tag, Order tag, and Payment gateway**, you can set the match value and select the affiliate (to whom the sale will be attributed).&#x20;
 
-![Set the match value and select the affiliate](<../../../.gitbook/assets/Screenshot 2021-11-29 222916.png>)
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 220846.png" alt=""><figcaption><p>Set the match value and select the affiliate</p></figcaption></figure>
 
-For conditions such as **First time customer** and **Old/Recurring Customer**, you can select the affiliate, to whom the sale will get attributed.&#x20;
+For conditions such as **First time customer** and **Old/Recurring Customer**, you can select the affiliate to whom the sale will be attributed.&#x20;
 
-![Select the affiliate](<../../../.gitbook/assets/Screenshot 2021-11-29 223340.png>)
+<figure><img src="../../../.gitbook/assets/image (4087).png" alt=""><figcaption><p>Select the affiliate</p></figcaption></figure>
 
-Finally, click on **Submit,** to save the rule-based tracking condition for sales.&#x20;
+Finally, click on **Submit**.&#x20;
 
-![](<../../../.gitbook/assets/image (2887).png>)
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-21 220850421.png" alt=""><figcaption><p>Click on Submit</p></figcaption></figure>
+
+The rule based tracking will be saved for the affiliate.&#x20;
+
+<figure><img src="../../../.gitbook/assets/image (4085).png" alt=""><figcaption></figcaption></figure>
+
+<details>
+
+<summary>Rule Based Tracking Examples</summary>
+
+**Example #1: Order Value Tracking**
+
+In the New commission rule window, select the "Order value >=" condition. Set the matching value and select the affiliate (to whom the sale will be attributed).
+
+The rule-based tracking for the order value will be set for your program, where any sale made for ≥ 100 will be attributed to the selected affiliate.
+
+<figure><img src="../../../.gitbook/assets/image (4089).png" alt=""><figcaption><p>Order Value Tracking</p></figcaption></figure>
+
+**Example #2: Customer Shipping State Tracking**
+
+In the New commission rule window, select the "Customer Shipping State" condition. Set the matching value and select the affiliate (to whom the sale will be attributed).&#x20;
+
+The rule-based tracking for the customer shipping state will be set for your program, so any sale with that customer shipping state will be attributed to the selected affiliate.
+
+<figure><img src="../../../.gitbook/assets/image (4090).png" alt=""><figcaption><p>Customer Shipping State Tracking</p></figcaption></figure>
+
+</details>
 
 {% embed url="https://youtu.be/rNRsJh9pOrw" %}
 Setup Rule Based Tracking for Sales

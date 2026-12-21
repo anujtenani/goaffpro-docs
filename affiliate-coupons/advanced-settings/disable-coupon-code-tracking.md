@@ -14,7 +14,7 @@ Here, go to the Conversion Preference Order section.
 
 <figure><img src="../../.gitbook/assets/image (3884).png" alt=""><figcaption><p>Conversion Preference Order</p></figcaption></figure>
 
-Now, disable the "Coupon code tracking" option.
+Now, disable the "**Coupon code tracking**" option.
 
 <figure><img src="../../.gitbook/assets/Screenshot 2026-05-25 2312321521.png" alt=""><figcaption><p>Disable the "Coupon code tracking" option</p></figcaption></figure>
 
