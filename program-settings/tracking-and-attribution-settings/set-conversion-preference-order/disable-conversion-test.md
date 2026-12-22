@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Disable Conversion Test
 
 **GoAffPro** provides you with the option to disable the conversion test for sale attribution.&#x20;

@@ -48,7 +48,7 @@ https://example.com/?aff=referral\_code
 
 <summary>Create Referral Link Identifiers</summary>
 
-#### To create referral link identifiers for affiliates:&#x20;
+##### To create referral link identifiers for affiliates:&#x20;
 
 Go to the **Settings** > **Tracking & Attribution > Referral Link Identifiers** sectio&#x6E;**.**&#x20;
 
