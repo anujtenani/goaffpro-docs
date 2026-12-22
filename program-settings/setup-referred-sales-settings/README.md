@@ -1,47 +1,19 @@
-# Setup Referred Sales Settings
+# Referred Sales Settings
 
-**GoAffPro** provides you with the option to set up the referred sales settings for affiliates.
+The Referred Sales settings section lets you set up the commission calculation and sale settings for your program. This includes options such as:
 
-To set up the referred sales settings for affiliates, go to the **General** section in the **Settings** tab of the GoAffPro admin panel.
+* [Commission Calculation Settings](set-commission-calculation-settings/)
+* [Disable Commission for Self Referral](disable-commission-for-self-referral.md)
+* [Record New Customer Purchases Only](give-commission-only-for-new-customers.md)
+* [Verify Sales Automatically](verify-sales-automatically/)
+  * [Customize Sales Verification](verify-sales-automatically/customize-sales-verification.md)
+* [Record Nil Sales](record-nil-sales.md)
+  * [Record Personal Coupon Sales](record-personal-coupon-sales.md)
 
-<figure><img src="../../.gitbook/assets/image (3605).png" alt=""><figcaption><p>Settings > General</p></figcaption></figure>
+Go to the **Settings > General** section of the GoAffPro admin panel.
 
-Now, go to the Sales section. Here, you have the option to set up how affiliate commissions are calculated in your program.
+<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>Settings > General</p></figcaption></figure>
 
-![Sales](<../../.gitbook/assets/image (2811).png>)
+Now, go to the **Sales** section. Here, you have the option to set up the commission calculation settings in your program.
 
-#### Setup commission calculation settings:
-
-{% content-ref url="set-commission-calculation-settings/" %}
-[set-commission-calculation-settings](set-commission-calculation-settings/)
-{% endcontent-ref %}
-
-#### Disable commission for self referrals:
-
-{% content-ref url="disable-commission-for-self-referral.md" %}
-[disable-commission-for-self-referral.md](disable-commission-for-self-referral.md)
-{% endcontent-ref %}
-
-#### Give commission only for new customers:
-
-{% content-ref url="give-commission-only-for-new-customers.md" %}
-[give-commission-only-for-new-customers.md](give-commission-only-for-new-customers.md)
-{% endcontent-ref %}
-
-#### Verify sales automatically:
-
-{% content-ref url="verify-sales-automatically/" %}
-[verify-sales-automatically](verify-sales-automatically/)
-{% endcontent-ref %}
-
-#### Record nil sales:&#x20;
-
-{% content-ref url="record-nil-sales.md" %}
-[record-nil-sales.md](record-nil-sales.md)
-{% endcontent-ref %}
-
-#### Record personal coupon sales:&#x20;
-
-{% content-ref url="record-personal-coupon-sales.md" %}
-[record-personal-coupon-sales.md](record-personal-coupon-sales.md)
-{% endcontent-ref %}
+<figure><img src="../../.gitbook/assets/image (4095).png" alt=""><figcaption><p>Sales</p></figcaption></figure>
