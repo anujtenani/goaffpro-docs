@@ -30,7 +30,7 @@ This option allows affiliates to have up to 10 referral codes.&#x20;
 
 <summary>Setup Multiple Referral Codes</summary>
 
-#### To set up multiple referral codes for affiliates as a merchant:
+##### To set up multiple referral codes for affiliates as a merchant:
 
 Go to the affiliate's profile settings.
 

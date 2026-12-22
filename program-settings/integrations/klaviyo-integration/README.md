@@ -102,13 +102,13 @@ Klaviyo will now get connected to the app.
 
 <summary>FAQ</summary>
 
-#### Will affiliate data get synced automatically with Klaviyo?
+##### Will affiliate data get synced automatically with Klaviyo?
 
 Yes, the affiliate data will get synced automatically with Klaviyo.&#x20;
 
 You also have the option to [manually sync the affiliate data](https://docs.goaffpro.com/how-tos/third-party-integrations/klaviyo-integration/manual-syncing), by clicking on Re-Sync in the Klaviyo section (Settings > Integrations).
 
-#### What affiliate data will get synced over in Klaviyo?
+##### What affiliate data will get synced over in Klaviyo?
 
 Currently, the affiliate data that will get synced over are:
 
@@ -128,7 +128,7 @@ Currently, the affiliate data that will get synced over are:
 * Facebook&#x20;
 * Instagram
 
-#### Why are my affiliate emails not syncing?
+##### Why are my affiliate emails not syncing?
 
 Affiliates not having verified their email address can cause the sync to fail. Make sure that your affiliates have verified their email address. To manually verify an affiliate's email address, follow this [guide](https://docs.goaffpro.com/how-tos/view-an-affiliates-profile/verify-an-affiliates-email-manually).
 

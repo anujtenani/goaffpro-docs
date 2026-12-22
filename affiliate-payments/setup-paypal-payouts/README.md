@@ -82,14 +82,14 @@ PayPal Payouts will now be connected.
 
 <summary>FAQ</summary>
 
-#### My PayPal Payouts Integration is not working: <a href="#my-paypal-payouts-integration-is-not-working" id="my-paypal-payouts-integration-is-not-working"></a>
+##### My PayPal Payouts Integration is not working: <a href="#my-paypal-payouts-integration-is-not-working" id="my-paypal-payouts-integration-is-not-working"></a>
 
 In the case that your PayPal Payouts integration is not working. Check the following:
 
 * Your PayPal account is a business account
 * You are using **Live** credentials and not Sandbox credentials.
 
-#### PayPal Error Troubleshooting
+##### PayPal Error Troubleshooting
 
 **PayPal Payouts IP Requirement:** If you are having difficulties making payments to affiliates using PayPal payouts? The PayPal team now requires a fixed IP address to process payouts.
 

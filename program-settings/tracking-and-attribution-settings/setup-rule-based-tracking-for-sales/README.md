@@ -70,7 +70,7 @@ The rule based tracking will be saved for the affiliate.&#x20;
 
 <summary>Rule Based Tracking Examples</summary>
 
-**Example #1: Order Value Tracking**
+##### **Example #1: Order Value Tracking**
 
 In the New commission rule window, select the "Order value >=" condition. Set the matching value and select the affiliate (to whom the sale will be attributed).
 
@@ -78,7 +78,7 @@ The rule-based tracking for the order value will be set for your program, where 
 
 <figure><img src="../../../.gitbook/assets/image (4089).png" alt=""><figcaption><p>Order Value Tracking</p></figcaption></figure>
 
-**Example #2: Customer Shipping State Tracking**
+##### **Example #2: Customer Shipping State Tracking**
 
 In the New commission rule window, select the "Customer Shipping State" condition. Set the matching value and select the affiliate (to whom the sale will be attributed).&#x20;
 
