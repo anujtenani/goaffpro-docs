@@ -8,19 +8,23 @@ description: New Features & Updates
 
 #### Affiliate Tax Withholding Rate
 
+Set up a custom [withholding or tax deduction rate](../program-management/manage-affiliates/affiliate-profile-settings/set-affiliates-withholding-tax-rate.md) for individual affiliates in your program.
 
+You can set this from the Affiliates > All Affiliates > Click on the affiliate's name to open their profile page > Settings > Tax ID section.
 
-<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220846.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220846.png" alt=""><figcaption><p>Affiliates > All Affiliates > Click on the affiliate's name > Settings > Tax ID section</p></figcaption></figure>
 
 #### Social Media Tracking&#x20;
 
+Set up social media campaign tracking for your affiliates. You can set up campaigns with details such as deliverables, milestones, assets, and stats.
 
+You can create campaigns from the Social Media > Campaigns section.
 
-<figure><img src="../.gitbook/assets/image (4098).png" alt=""><figcaption><p>Social Media</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4098).png" alt=""><figcaption><p>Social Media > Campaigns</p></figcaption></figure>
 
+Here, you can set up and monitor the affiliate campaign.&#x20;
 
-
-<figure><img src="../.gitbook/assets/image (4097).png" alt=""><figcaption><p>Campaign Tracking Setup</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4097).png" alt=""><figcaption><p>Setup &#x26; Monitor Campaign</p></figcaption></figure>
 
 ***
 
@@ -28,19 +32,30 @@ description: New Features & Updates
 
 #### Affiliate Notification Email Logs
 
+View the [email notification logs](https://docs.goaffpro.com/program-management/manage-affiliates/affiliate-profile-settings/set-affiliates-notification-preferences#affiliate-email-log) for affiliates to check the emails sent to them, along with the dates and times they were sent and delivered.
 
+You can check this from the Affiliates > All Affiliates > Click on the affiliate's name to open their profile page > Settings > Notification Preferences section.
 
-<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220842.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220842 (1).png" alt=""><figcaption><p>Affiliates > All Affiliates > Click on the affiliate's name > Settings > Notification Preferences section</p></figcaption></figure>
 
 #### Program Analytics&#x20;
 
+The Analytics tab now also displays data points such as:&#x20;
 
+* Cost per new customer acquisition: Average cost to the company per new customer order in the program. (total cost to company/number of new customer orders)
+* Average order value: Average order value of the sales made through affiliate referrals.
+* Conversion rate: Average order value of the sales made through affiliate referrals.Percentage of total orders relative to total referrals. (number of orders/number of referrals \* 100)
+* ROAS: Revenue generated based on the total cost to the company. (total revenue/total cost to company)
 
-<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220850.png" alt=""><figcaption></figcaption></figure>
+You can view these from the Analytics > Visits section.&#x20;
+
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220850.png" alt=""><figcaption><p>Analytics > Visits</p></figcaption></figure>
 
 #### Sales Tab Update
 
+The Sales tab has been updated. The "pending approval" table and "all sales" table have been combined into a single sales table. You can now view all the sales recorded using affiliate referrals here and filter them by affiliate name, status, order number, order type, and date.
 
+You can check this from the Sales tab in your admin panel.&#x20;
 
 <figure><img src="../.gitbook/assets/image (4096).png" alt=""><figcaption><p>Sales</p></figcaption></figure>
 
