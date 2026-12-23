@@ -4,6 +4,46 @@ description: New Features & Updates
 
 # Changelog
 
+### October 2026
+
+#### Affiliate Tax Withholding Rate
+
+
+
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220846.png" alt=""><figcaption></figcaption></figure>
+
+#### Social Media Tracking&#x20;
+
+
+
+<figure><img src="../.gitbook/assets/image (4098).png" alt=""><figcaption><p>Social Media</p></figcaption></figure>
+
+
+
+<figure><img src="../.gitbook/assets/image (4097).png" alt=""><figcaption><p>Campaign Tracking Setup</p></figcaption></figure>
+
+***
+
+### September 2026
+
+#### Affiliate Notification Email Logs
+
+
+
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220842.png" alt=""><figcaption></figcaption></figure>
+
+#### Program Analytics&#x20;
+
+
+
+<figure><img src="../.gitbook/assets/Screenshot 2026-12-23 220850.png" alt=""><figcaption></figcaption></figure>
+
+#### Sales Tab Update
+
+
+
+<figure><img src="../.gitbook/assets/image (4096).png" alt=""><figcaption><p>Sales</p></figcaption></figure>
+
 ### August 2026
 
 #### Give Commission Only for New Customers
