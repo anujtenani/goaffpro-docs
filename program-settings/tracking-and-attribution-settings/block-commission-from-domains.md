@@ -18,6 +18,6 @@ After this, click on **Save**.
 
 ![](<../../.gitbook/assets/Annotation 2020-08-24 201348.png>)
 
-{% embed url="https://youtu.be/50h6FnhkFQQ" %}
+{% embed url="https://youtu.be/P4FnUYSjt2c" %}
 Block Commission from Domains
 {% endembed %}
