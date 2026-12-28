@@ -8,15 +8,15 @@ With the multiple referral codes feature, affiliates can create and manage multi
 
 To allow affiliates to have multiple referral codes, go to the **Tracking & Attribution** section of the **Settings** tab in the GoAffPro admin panel.
 
-<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4100).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
 
 Now, go to the Referral link section.
 
-<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4101).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 Here, in the Multiple Referral Codes option, enable the **toggle**.
 
-<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-07 1752102412.png" alt=""><figcaption><p>Enable the toggle</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Screenshot 2026-12-28 21385421515.png" alt=""><figcaption><p>Enable the toggle</p></figcaption></figure>
 
 After this, affiliates can have multiple referral codes.
 
@@ -24,7 +24,7 @@ After this, affiliates can have multiple referral codes.
 This option allows affiliates to have up to 10 referral codes.&#x20;
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (4058).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4102).png" alt=""><figcaption></figcaption></figure>
 
 <details>
 

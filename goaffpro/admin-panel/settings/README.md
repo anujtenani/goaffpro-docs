@@ -122,6 +122,7 @@ Here, configure your program's **tracking and attribution** settings. This inclu
 
 * Referral link
   * Default Referral Link
+  * Referral Code Persistence
   * Auto ref linking
   * Multiple Referral Codes
   * Referral Link Style

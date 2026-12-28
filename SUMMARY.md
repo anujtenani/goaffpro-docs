@@ -582,6 +582,7 @@
   * [Affiliate Conflict Resolution](program-settings/cookie-settings/affiliate-conflict-resolution.md)
 * [Referral Link Configuration](program-settings/referral-link-configuration/README.md)
   * [Set Default Referral Link](program-settings/referral-link-configuration/set-default-referral-link.md)
+  * [Retain Referral Code in URL](program-settings/referral-link-configuration/retain-referral-code-in-url.md)
   * [Automatically Add Referral Code to Outgoing Links](program-settings/referral-link-configuration/automatically-add-referral-code-to-outgoing-links.md)
   * [Enable Multiple Referral Codes for Affiliates](program-settings/referral-link-configuration/enable-multiple-referral-codes-for-affiliates/README.md)
     * [Setup Multiple Referral Codes](program-settings/referral-link-configuration/enable-multiple-referral-codes-for-affiliates/set-multiple-referral-codes.md)

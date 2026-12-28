@@ -10,9 +10,9 @@ In the **Tracking & Attribution** section, you can configure referral link and c
 
 ### **Referral Link**
 
-The **Referral Link** section lets you configure the default referral link and the default network link. You can also enable auto ref linking and multiple referral codes. You can customize the referral link style, set referral link identifiers, specify referral parameters (UTM parameters), and generate shortened referral links.
+The **Referral Link** section lets you configure the default referral link and the default network link. You can also enable referral code persistence, auto ref linking, and multiple referral codes. You can customize the referral link style, set referral link identifiers, specify referral parameters (UTM parameters), and generate shortened referral links.
 
-<figure><img src="../../../.gitbook/assets/image (4011).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4099).png" alt=""><figcaption><p>Referral link</p></figcaption></figure>
 
 {% content-ref url="../../../program-settings/referral-link-configuration/" %}
 [referral-link-configuration](../../../program-settings/referral-link-configuration/)

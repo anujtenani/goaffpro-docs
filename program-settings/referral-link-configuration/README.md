@@ -3,6 +3,7 @@
 The **Referral Link** section allows for various configurations of affiliate referral links. This includes options such as:
 
 * [Default Referral Link](set-default-referral-link.md)
+* [Referral Code Persistence](retain-referral-code-in-url.md)
 * [Auto ref linking](automatically-add-referral-code-to-outgoing-links.md)
 * [Multiple Referral Codes](enable-multiple-referral-codes-for-affiliates/)
 * [Referral Link Style](set-referral-link-style.md)
