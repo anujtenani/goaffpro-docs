@@ -4,6 +4,87 @@ description: New Features & Updates
 
 # Changelog
 
+### December 2026
+
+#### Tracking & Attribution Settings
+
+A [tracking & attribution](admin-panel/settings/tracking-and-attribution.md) section has been added to the program settings, which lists the referral link and cookie settings below:
+
+* Referral link
+  * Default Referral Link
+  * Referral Code Persistence
+  * Auto Ref Linking
+  * Multiple Referral Codes
+  * Referral Link Style
+  * Referral Link Identifiers
+  * Generate Shortened Links
+* Cookie
+  * Cookie Duration
+  * Remove Tracking After Order
+  * Cart Based Tracking
+  * Customer Cookie Consent
+  * Affiliate Conflict Resolution
+* Conversion Preference Order
+* Rule Based Tracking
+* Blocked IP/Origins
+* Block Google Ads
+* Click to Conversion Window
+* Order Processing Delay
+
+You can find these options in the Settings > Tracking & Attribution section.
+
+<figure><img src="../.gitbook/assets/image (4107).png" alt=""><figcaption><p>Settings > Tracking &#x26; Attribution</p></figcaption></figure>
+
+#### Payment Settings&#x20;
+
+The [payment settings](admin-panel/settings/payments.md) section has been updated. Features like the W9 Form, T4A information, and invoices have been moved to the Payment settings.
+
+You can check these in the Settings > Payments section.&#x20;
+
+<figure><img src="../.gitbook/assets/image (4108).png" alt=""><figcaption><p>Settings > Payments section</p></figcaption></figure>
+
+***
+
+### November 2026
+
+#### Sales Reporting update
+
+The [sales reporting](../program-settings/advanced-settings/setup-sales-reporting.md) option has been updated, allowing you to set the volume calculations based on line items, commissionable line items, or commissionable product-qualified volume. You can also choose between default and qualified volume for commission calculation.
+
+You can set this from the Settings > Advanced > Sale reporting section.&#x20;
+
+<figure><img src="../.gitbook/assets/image (4103).png" alt=""><figcaption><p>Settings > Advanced > Sale reporting section</p></figcaption></figure>
+
+#### Tracking Performance Update
+
+The tracking performance feature has been updated. It now has two loading modes, App Embed and Super App Embed.
+
+You can check this in Settings > Developer > Tracking Performance.
+
+<figure><img src="../.gitbook/assets/image (4104).png" alt=""><figcaption><p>Settings > Developer > Tracking Performance section</p></figcaption></figure>
+
+#### Captcha Integration
+
+The captcha integration option has been updated. It now uses the Cloudflare Turnstile captcha by default. You also have the option now to set up custom Cloudflare Turnstile or Google reCAPTCHA for your affiliate portal signup and login pages.
+
+You can set this from the Settings > Integrations > Captcha section.&#x20;
+
+<figure><img src="../.gitbook/assets/image (4105).png" alt=""><figcaption><p>Settings > Integrations > Captcha section</p></figcaption></figure>
+
+#### Shopify Hydrogen/Headless
+
+Configure affiliate tracking for your [Shopify Hydrogen](../program-settings/integrations/shopify-hydrogen-headless-setup.md) or custom headless storefront.&#x20;
+
+You can configure this from the Settings > Integrations > Hydrogen/Headless setup section.&#x20;
+
+<figure><img src="../.gitbook/assets/image (4106).png" alt=""><figcaption><p>Settings > Integrations </p></figcaption></figure>
+
+Copy the tracking code and add it inside the `<head>` tag of the index.html file in your Hydrogen (or headless) project.
+
+<figure><img src="../.gitbook/assets/image (4109).png" alt=""><figcaption><p>Hydrogen / Headless Setup</p></figcaption></figure>
+
+***
+
 ### October 2026
 
 #### Affiliate Tax Withholding Rate
@@ -117,7 +198,7 @@ You can configure this option from the Marketing > For Affiliates section.&#x20;
 
 <figure><img src="../.gitbook/assets/image (3917).png" alt=""><figcaption><p>Marketing > For Affiliates</p></figcaption></figure>
 
-After enabling, affiliates can manage their contacts through the dashboard. They can also create and send email campaigns to their contacts or leads.
+After enabling it, affiliates can manage their contacts through the dashboard. They can also create and send email campaigns to their contacts or leads.
 
 <figure><img src="../.gitbook/assets/image (3918).png" alt=""><figcaption><p>Affiliate Dashboard > Marketing Tools > Contacts</p></figcaption></figure>
 
@@ -127,7 +208,7 @@ After enabling, affiliates can manage their contacts through the dashboard. They
 
 #### Developer Section
 
-A [developer section](admin-panel/settings/developer.md) has been added to the program settings, which has all the developer features listed:
+A [developer section](admin-panel/settings/developer.md) has been added to the program settings, which has all the developer features listed below:
 
 * Webhooks
 * Access Tokens
@@ -141,7 +222,7 @@ You can find this in the Settings > Developer section.
 
 #### Extras section&#x20;
 
-The [account owner](../program-settings/extra-settings/transfer-account-ownership.md) and [two-factor authentication](../program-settings/extra-settings/setup-two-factor-authentication/) options have now been moved to the extras section in the program settings.&#x20;
+The [account owner](../program-settings/extra-settings/transfer-account-ownership.md) and [two-factor authentication](../program-settings/extra-settings/setup-two-factor-authentication/) options have now been moved to the Extras section in the program settings.&#x20;
 
 You can find these options in the Settings > Extras section.&#x20;
 
@@ -215,7 +296,7 @@ You can enable the Earnings Report option from the Settings > Extras section.&#x
 
 <figure><img src="../.gitbook/assets/image (3827).png" alt=""><figcaption><p>Settings > Extras > Earnings Reports</p></figcaption></figure>
 
-After enabling, affiliates can download their payout earnings report from the Payments section in their dashboard.&#x20;
+After enabling it, affiliates can download their payout earnings report from the Payments section in their dashboard.&#x20;
 
 <figure><img src="../.gitbook/assets/image (3830).png" alt=""><figcaption><p>Affiliate Dashboard > Payments</p></figcaption></figure>
 
@@ -262,13 +343,13 @@ You can enable this from the Look and Feel > Toolbars > Shopping with Popup sect
 
 Integrate a [chat widget](../affiliate-portal-customization/advanced-customization/chat-widget-integration.md) into your affiliate portal. This will allow you to chat with your affiliates.&#x20;
 
-You can integrate it by pasting the widget code (from the chat service) to the Look and Feel > Affiliate Dashboard > Custom Javascript Code section.
+You can integrate it by pasting the widget code (from the chat service) to the Look and Feel > Affiliate Dashboard > Custom JavaScript Code section.
 
 <figure><img src="../.gitbook/assets/image (3794).png" alt=""><figcaption><p>Look and Feel > Affiliate Dashboard > Custom JavaScript Code section</p></figcaption></figure>
 
 #### Click to Conversion Window
 
-Set a [timeframe](../program-settings/tracking-and-attribution-settings/set-click-to-conversion-window.md) during which a referred customer must make a purchase for the affiliate to receive credit for that sale. It can help in preventing fraud, such as cookie stuffing on the order confirmation page through browser extensions.
+Set a [timeframe](../program-settings/tracking-and-attribution-settings/set-click-to-conversion-window.md) during which a referred customer must make a purchase for the affiliate to receive credit for that sale. It can help prevent fraud, such as cookie stuffing on the order confirmation page through browser extensions.
 
 You can set it from the Settings > Advanced > Click to Conversion window section.
 
@@ -426,7 +507,7 @@ You can create these custom email templates from Settings > Notifications > Affi
 
 The invoice feature now lets you create multiple invoice templates.&#x20;
 
-You can create it from the Settings > Extras > Invoices > New Invoice template.&#x20;
+You can create them from Settings > Extras > Invoices > New Invoice template.&#x20;
 
 <figure><img src="../.gitbook/assets/image (3796).png" alt=""><figcaption><p>Settings > Extras > Invoices > New Invoice template</p></figcaption></figure>
 
@@ -510,7 +591,7 @@ You can set them from the Settings > Advanced > Referral Link section.&#x20;
 
 #### Store Credit Redemption at Checkout
 
-Allows your affiliates to redeem their pending payment as store credits at the store checkout.
+Allows your affiliates to redeem their pending payment as store credit at the store checkout.
 
 You can set this from the Settings > Payments > Supported Payment Methods section > Enable the "Show in checkout page" option.&#x20;
 
@@ -530,7 +611,7 @@ You can enable this from the Look and Feel > Store Profile > Prevent Indexing se
 
 #### Coupon Templates
 
-Create [coupon templates](../affiliate-coupons/setup-referral-coupons/create-coupon-templates.md) with custom configurations and assign coupons to affiliates using those template.&#x20;
+Create [coupon templates](../affiliate-coupons/setup-referral-coupons/create-coupon-templates.md) with custom configurations and assign coupons to affiliates using those templates.&#x20;
 
 You can create the coupon template from the Coupons > Automatic Coupons > Create coupon template option.&#x20;
 
@@ -652,7 +733,7 @@ You can enable this from the Coupons > Dynamic Coupons section.
 
 The membership plan feature can now be set up with a [product purchase](https://docs.goaffpro.com/program-settings/extra-settings/setup-membership-plans/setup-product-purchase-plan) option for affiliates. This allows affiliates to purchase a product that you choose for their membership in your affiliate program.&#x20;
 
-You can create the plan from the Membership Plans > New Payment Plan > Select the "One time product purchase" plan type.&#x20;
+You can create the plan from Membership Plans > New Payment Plan > Select the "One time product purchase" plan type.&#x20;
 
 <figure><img src="../.gitbook/assets/Screenshot 2025-12-31 1750404.png" alt=""><figcaption><p>Membership Plans > New Payment </p></figcaption></figure>
 
@@ -676,6 +757,6 @@ You can set them from the Coupons > Automatic Coupons > Click on Change > Advanc
 
 The process for [assigning coupons](https://docs.goaffpro.com/affiliate-coupons/assign-coupon-to-affiliate) to affiliates has been updated for improved clarity. You now have clearer options for assigning coupons, whether you want to create a new coupon code in your store or use an existing store coupon to assign to an affiliate.
 
-You can assign coupons to affiliates from the Coupons > Coupon Based Commissions > Assign coupon to affiliate.&#x20;
+You can assign coupons to affiliates from Coupons > Coupon Based Commissions > Assign coupon to affiliate.&#x20;
 
 <figure><img src="../.gitbook/assets/Screenshot 2025-12-31 180527.png" alt=""><figcaption><p>Coupons > Coupon Based Commissions > Assign coupon to affiliate</p></figcaption></figure>
